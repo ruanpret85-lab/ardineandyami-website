@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs in Spain — Ardine &amp; Yami</title>
+<meta name="description" content="International recruitment and job opportunities in Spain.">
+<link rel="icon" href="ardine-yami-logo.png">
+<script>window.AY_STATIC=true;window.AY_BASE="";window.AY_ROUTE={"page":"country","param":"spain"};</script>
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="styles.css">
+<script src="_ds_bundle.js"></script>
+<script src="image-slot.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&amp;family=Barlow+Condensed:wght@400;600&amp;display=swap">
+<style>.ay-logo{background-image:url(ardine-yami-logo.png)}body{margin:0;text-wrap:pretty}a{color:var(--color-accent-700);text-decoration:none}a:hover{color:var(--color-accent-900);text-decoration:underline}</style>
+</helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#5980a6"></rect><text x="50" y="60" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#f2f2f3">A&amp;Y</text></svg></template>
+<div style="min-height:100vh;background:var(--color-bg);color:var(--color-text);font-family:var(--font-body)">
+
+<header style="position:sticky;top:0;z-index:20;background:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+  <div style="max-width:1280px;margin:0 auto;padding:14px clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px">
+    <button onClick="{{ go.home }}" aria-label="Ardine &amp; Yami — home" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:10px">
+      <span style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center"><span class="ay-logo" role="img" aria-label="Ardine &amp; Yami" style="display:block;width:200px;height:46px;background-size:250.8px 250.8px;background-position:-26px -96px;background-repeat:no-repeat;mix-blend-mode:multiply"></span><span style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--color-accent-700);font-weight:600;white-space:nowrap">International Recruitment</span></span>
+    </button>
+    <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+      <nav style="display:flex;gap:20px;flex:1;justify-content:center;font-size:14px;font-weight:500">
+        <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="8">
+          <button onClick="{{ n.go }}" style="all:unset;cursor:pointer;padding:6px 0;white-space:nowrap" style-hover="color:var(--color-accent-700)">{{ n.label }}</button>
+        </sc-for>
+      </nav>
+    </sc-if>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;align-items:center">
+      <sc-if value="{{ showCtas }}" hint-placeholder-val="{{ true }}">
+        <button class="btn btn-secondary" onClick="{{ go.jobs }}">Find International Jobs</button>
+        <button class="btn btn-primary" onClick="{{ go.employers }}">Hire International Talent</button>
+      </sc-if>
+      <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+        <button class="btn btn-secondary" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpen }}">{{ menuLabel }}</button>
+      </sc-if>
+    </div>
+  </div>
+  <sc-if value="{{ menuVisible }}" hint-placeholder-val="{{ false }}">
+    <nav style="border-top:1px solid var(--color-divider);padding:8px clamp(20px,5vw,56px) 20px;display:flex;flex-direction:column">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="8">
+        <button onClick="{{ n.go }}" style="all:unset;cursor:pointer;padding:12px 0;min-height:24px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:20px;text-transform:uppercase" style-hover="color:var(--color-accent-700)">{{ n.label }}</button>
+      </sc-for>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:16px">
+        <button class="btn btn-secondary" onClick="{{ go.jobs }}">Find International Jobs</button>
+        <button class="btn btn-primary" onClick="{{ go.employers }}">Hire International Talent</button>
+      </div>
+    </nav>
+  </sc-if>
+</header>
+
+<main>
+<!-- ============ HOME ============ -->
+<sc-if value="{{ is.home }}" hint-placeholder-val="{{ true }}">
+  <section style="max-width:1280px;margin:0 auto;padding:clamp(48px,8vw,112px) clamp(20px,5vw,56px) 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <h1 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(44px,6.4vw,88px);line-height:1.02;text-transform:uppercase;margin:0;letter-spacing:0.01em">Connecting global talent with international opportunities</h1>
+      <p style="font-size:18px;line-height:1.6;margin:0;max-width:58ch;color:color-mix(in srgb,var(--color-text) 80%,transparent)">We connect professionals from around the world with employers seeking the right skills, experience and potential. Through our international recruitment network, we support opportunities across the UK, Australia, Canada, Germany, New Zealand, France, Spain and the GCC.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" onClick="{{ go.jobs }}">Explore job opportunities</button>
+        <button class="btn btn-secondary" onClick="{{ go.employers }}">Find the right talent</button>
+      </div>
+    </div>
+    <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:5/4">
+      <sc-for list="{{ pic.hero }}" as="p" hint-placeholder-count="0"><div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ p.src }})"></div></sc-for><sc-if value="{{ nopic.hero }}" hint-placeholder-val="{{ true }}"><image-slot id="home-hero" src="{{ slotSrc.hero }}" shape="rect" placeholder="Hero photograph — professionals in an international business setting"></image-slot></sc-if>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+      <button onClick="{{ go.candidates }}" style="all:unset;cursor:pointer;padding:40px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--color-divider)" style-hover="background:var(--color-accent-100)">
+        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">I'm a candidate</span>
+        <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:32px;text-transform:uppercase">Search vacancies and submit your CV →</span>
+      </button>
+      <button onClick="{{ go.employers }}" style="all:unset;cursor:pointer;padding:40px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:12px" style-hover="background:var(--color-accent-100)">
+        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">I'm an employer</span>
+        <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:32px;text-transform:uppercase">Tell us the roles you need to fill →</span>
+      </button>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">01 · Who we are</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">One recruitment network, sourcing talent across borders</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px;font-size:17px;line-height:1.65">
+      <p style="margin:0">Ardine &amp; Yami is an international recruitment agency headquartered in the United Arab Emirates, with regional offices in India, the United Kingdom and Australia. Our teams source candidates internationally and work with employers abroad to find suitable matches.</p>
+      <p style="margin:0">We keep the service personal: clear communication at every stage, structured screening, and an honest view of what each role requires.</p>
+      <a href="#" onClick="{{ go.about }}" style="font-weight:600">About Ardine &amp; Yami →</a>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,56px) 96px;display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid var(--color-divider);padding-bottom:16px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">02 · Our global reach</span>
+        <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">Destination markets — Europe, Oceania, North America &amp; the GCC</h2>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:32px">
+      <sc-for list="{{ countries }}" as="c" hint-placeholder-count="7">
+        <button onClick="{{ c.open }}" class="card blueprint" style="all:unset;cursor:pointer;position:relative;border:1px solid var(--color-divider);padding:16px;display:flex;flex-direction:column;gap:14px" style-hover="background:var(--color-accent-100)">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <div style="aspect-ratio:4/3;position:relative;overflow:hidden;background:var(--color-neutral-100)"><sc-if value="{{ c.img }}" hint-placeholder-val="{{ false }}"><div role="img" aria-label="{{ c.imgHint }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ c.img }})"></div></sc-if><sc-if value="{{ c.noImg }}" hint-placeholder-val="{{ true }}"><image-slot id="{{ c.imgId }}" shape="rect" placeholder="{{ c.imgHint }}"></image-slot></sc-if></div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+            <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:24px;text-transform:uppercase">{{ c.name }}</span>
+            <span style="font-size:12px;letter-spacing:0.08em;font-weight:600;color:var(--color-accent-700)">{{ c.code }}</span>
+          </div>
+          <span style="font-size:14px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 75%,transparent)">{{ c.short }}</span>
+        </button>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="background:var(--color-accent-900);color:var(--color-bg)">
+    <div style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-200)">03 · Our global offices</span>
+        <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">One head office, three regional teams</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:1px solid var(--color-accent-700)">
+        <sc-for list="{{ offices }}" as="o" hint-placeholder-count="5">
+          <div style="padding:24px 20px 24px 0;border-bottom:1px solid var(--color-accent-700);display:flex;flex-direction:column;gap:8px">
+            <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-200)">{{ o.role }}</span>
+            <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase">{{ o.country }}</span>
+            <span style="font-size:14px;line-height:1.5;color:var(--color-accent-200)">{{ o.address }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <a href="#" onClick="{{ go.offices }}" style="color:var(--color-bg);font-weight:600">View office details →</a>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--color-divider);padding-bottom:16px">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">04 · Recruitment services</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">What we do for employers and candidates</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:32px">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="12">
+        <button onClick="{{ s.open }}" class="card blueprint" style="all:unset;cursor:pointer;position:relative;border:1px solid var(--color-divider);padding:24px;display:flex;flex-direction:column;gap:10px" style-hover="background:var(--color-accent-100)">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <span style="font-size:12px;letter-spacing:0.08em;font-weight:600;color:var(--color-accent-700)">{{ s.num }}</span>
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase">{{ s.name }}</span>
+          <span style="font-size:14px;line-height:1.55;color:color-mix(in srgb,var(--color-text) 75%,transparent)">{{ s.desc }}</span>
+          <span style="font-size:13px;font-weight:600;color:var(--color-accent-700)">Learn more →</span>
+        </button>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">05 · Industries we serve</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">Sectors we recruit for</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));border-top:1px solid var(--color-divider)">
+      <sc-for list="{{ industries }}" as="i" hint-placeholder-count="11">
+        <div style="padding:16px 0;border-bottom:1px solid var(--color-divider);display:flex;gap:12px;font-size:16px"><span style="color:var(--color-accent-700);font-weight:600;font-size:12px;padding-top:3px">{{ i.num }}</span>{{ i.name }}</div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">06 · How it works</span>
+        <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">Our recruitment process</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px">
+        <div style="display:flex;flex-direction:column;gap:0">
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase;padding-bottom:12px;border-bottom:1px solid var(--color-text)">For candidates</span>
+          <sc-for list="{{ stepsCand }}" as="st" hint-placeholder-count="5">
+            <div style="display:grid;grid-template-columns:48px 1fr;padding:16px 0;border-bottom:1px solid var(--color-divider);font-size:16px;line-height:1.5"><span style="font-family:var(--font-heading);font-size:22px;color:var(--color-accent-700)">{{ st.n }}</span>{{ st.t }}</div>
+          </sc-for>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:0">
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase;padding-bottom:12px;border-bottom:1px solid var(--color-text)">For employers</span>
+          <sc-for list="{{ stepsEmp }}" as="st" hint-placeholder-count="5">
+            <div style="display:grid;grid-template-columns:48px 1fr;padding:16px 0;border-bottom:1px solid var(--color-divider);font-size:16px;line-height:1.5"><span style="font-family:var(--font-heading);font-size:22px;color:var(--color-accent-700)">{{ st.n }}</span>{{ st.t }}</div>
+          </sc-for>
+        </div>
+      </div>
+      <p style="margin:0;font-size:14px;line-height:1.6;max-width:80ch;color:color-mix(in srgb,var(--color-text) 75%,transparent)">Final hiring decisions are made by employers. Work permits and visas are decided by the relevant government authorities. We do not guarantee employment, sponsorship or immigration outcomes.</p>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px;align-items:start">
+    <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:4/5">
+      <sc-for list="{{ pic.why }}" as="p" hint-placeholder-count="0"><div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ p.src }})"></div></sc-for><sc-if value="{{ nopic.why }}" hint-placeholder-val="{{ true }}"><image-slot id="home-why" src="{{ slotSrc.why }}" shape="rect" placeholder="Photograph — consultant in conversation with a candidate"></image-slot></sc-if>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">07 · Why work with us</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">How we work</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0 32px;border-top:1px solid var(--color-divider)">
+        <sc-for list="{{ why }}" as="w" hint-placeholder-count="8">
+          <div style="padding:18px 0;border-bottom:1px solid var(--color-divider);display:flex;flex-direction:column;gap:6px">
+            <span style="font-weight:600;font-size:16px">{{ w.t }}</span>
+            <span style="font-size:14px;line-height:1.5;color:color-mix(in srgb,var(--color-text) 75%,transparent)">{{ w.d }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:32px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">08 · Latest opportunities</span>
+          <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">Current vacancies</h2>
+        </div>
+        <button class="btn btn-secondary" onClick="{{ go.jobs }}">Browse all vacancies</button>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:32px">
+        <sc-for list="{{ latestJobs }}" as="j" hint-placeholder-count="3">
+          <div class="card blueprint" style="position:relative;border:1px solid var(--color-divider);padding:24px;display:flex;flex-direction:column;gap:14px">
+            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><sc-if value="{{ j.sample }}" hint-placeholder-val="{{ false }}"><span class="tag tag-outline">Sample listing</span></sc-if><sc-if value="{{ j.isLive }}" hint-placeholder-val="{{ false }}"><span class="tag tag-accent">Now hiring</span></sc-if><span class="tag tag-accent">{{ j.type }}</span></div>
+            <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:26px;line-height:1.1;text-transform:uppercase">{{ j.title }}</span>
+            <span style="font-size:14px;color:color-mix(in srgb,var(--color-text) 75%,transparent)">{{ j.employer }}</span>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:14px;border-top:1px solid var(--color-divider);padding-top:14px">
+              <span>{{ j.city }}, {{ j.country }}</span><span>{{ j.cat }}</span><span>{{ j.exp }}</span><span>{{ j.salary }}</span>
+            </div>
+            <span style="font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:color-mix(in srgb,var(--color-text) 70%,transparent)">Posted {{ j.posted }}</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-secondary" onClick="{{ j.open }}">View details</button><button class="btn btn-primary" onClick="{{ j.apply }}">Apply now</button></div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+    <div style="padding:80px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:20px;align-items:start;border-top:1px solid var(--color-divider)">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">For candidates</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(30px,3.4vw,44px);line-height:1.05;text-transform:uppercase;margin:0">Your next career opportunity could be international</h2>
+      <button class="btn btn-primary" onClick="{{ go.jobs }}">Explore jobs</button>
+    </div>
+    <div style="padding:80px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:20px;align-items:start;background:var(--color-accent-900);color:var(--color-bg)">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-200)">For employers</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(30px,3.4vw,44px);line-height:1.05;text-transform:uppercase;margin:0">Find the right talent for your business</h2>
+      <button class="btn btn-secondary" onClick="{{ go.employers }}" style="color:var(--color-bg);border-color:var(--color-bg)">Request recruitment support</button>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:96px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">09 · Testimonials</span>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(32px,4vw,52px);line-height:1.05;text-transform:uppercase;margin:0">In their words</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px">
+      <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="2">
+        <figure class="blueprint" style="margin:0;position:relative;border:1px dashed var(--color-divider);padding:32px;display:flex;flex-direction:column;gap:20px">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <span class="tag tag-outline" style="align-self:start">Sample — replace with approved testimonial</span>
+          <blockquote style="margin:0;font-family:var(--font-heading);font-size:26px;line-height:1.25">“{{ t.q }}”</blockquote>
+          <figcaption style="font-size:14px;color:color-mix(in srgb,var(--color-text) 70%,transparent)">— {{ t.by }}</figcaption>
+        </figure>
+      </sc-for>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ GENERIC PAGE HEAD ============ -->
+<sc-if value="{{ notHome }}" hint-placeholder-val="{{ false }}">
+  <section style="border-bottom:1px solid var(--color-divider)">
+    <div style="max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,56px) 48px;display:flex;flex-direction:column;gap:20px">
+      <div style="display:flex;gap:8px;font-size:13px;flex-wrap:wrap"><a href="#" onClick="{{ go.home }}">Home</a><span>/</span><span>{{ head.crumb }}</span></div>
+      <span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">{{ head.kicker }}</span>
+      <h1 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:clamp(40px,5.6vw,76px);line-height:1.02;text-transform:uppercase;margin:0;max-width:20ch">{{ head.title }}</h1>
+      <p style="font-size:18px;line-height:1.6;margin:0;max-width:64ch;color:color-mix(in srgb,var(--color-text) 80%,transparent)">{{ head.intro }}</p>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ ABOUT ============ -->
+<sc-if value="{{ is.about }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
+    <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:4/3">
+      <sc-for list="{{ pic.about }}" as="p" hint-placeholder-count="0"><div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ p.src }})"></div></sc-for><sc-if value="{{ nopic.about }}" hint-placeholder-val="{{ true }}"><image-slot id="about-team" src="{{ slotSrc.about }}" shape="rect" placeholder="Photograph — the Ardine &amp; Yami team"></image-slot></sc-if>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+    <div style="display:flex;flex-direction:column;gap:20px;font-size:17px;line-height:1.65">
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:36px;text-transform:uppercase;margin:0">Our approach</h2>
+      <p style="margin:0">We source candidates internationally and connect qualified people with employers abroad. Our UAE head office coordinates with regional teams in India, the United Kingdom and Australia, so candidates and clients have a local point of contact.</p>
+      <p style="margin:0">We focus on suitable matches rather than volume: understanding the role, screening carefully, and keeping both sides informed.</p>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ SERVICES ============ -->
+<sc-if value="{{ is.services }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px">
+    <sc-for list="{{ services }}" as="s" hint-placeholder-count="12">
+      <button onClick="{{ s.open }}" class="card blueprint" style="all:unset;cursor:pointer;position:relative;border:1px solid var(--color-divider);padding:24px;display:flex;flex-direction:column;gap:10px" style-hover="background:var(--color-accent-100)">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <span style="font-size:12px;letter-spacing:0.08em;font-weight:600;color:var(--color-accent-700)">{{ s.num }}</span>
+        <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:24px;text-transform:uppercase">{{ s.name }}</span>
+        <span style="font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--color-text) 75%,transparent)">{{ s.desc }}</span>
+        <span style="font-size:13px;font-weight:600;color:var(--color-accent-700)">View service →</span>
+      </button>
+    </sc-for>
+  </section>
+</sc-if>
+
+<!-- ============ SERVICE DETAIL ============ -->
+<sc-if value="{{ is.service }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
+    <div style="display:flex;flex-direction:column;gap:24px;font-size:17px;line-height:1.65">
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:32px;text-transform:uppercase;margin:0">What this service covers</h2>
+      <p style="margin:0">{{ svc.long }}</p>
+      <div style="display:flex;flex-direction:column;border-top:1px solid var(--color-divider)">
+        <sc-for list="{{ svcSteps }}" as="st" hint-placeholder-count="4">
+          <div style="display:grid;grid-template-columns:48px 1fr;padding:14px 0;border-bottom:1px solid var(--color-divider);font-size:16px"><span style="font-family:var(--font-heading);font-size:20px;color:var(--color-accent-700)">{{ st.n }}</span>{{ st.t }}</div>
+        </sc-for>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-primary" onClick="{{ go.employers }}">Request this service</button><button class="btn btn-secondary" onClick="{{ go.jobs }}">See related vacancies</button></div>
+    </div>
+    <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:4/3">
+      <sc-for list="{{ pic.svc }}" as="p" hint-placeholder-count="0"><div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ p.src }})"></div></sc-for><sc-if value="{{ nopic.svc }}" hint-placeholder-val="{{ true }}"><image-slot id="{{ svc.imgId }}" src="{{ slotSrc.svc }}" shape="rect" placeholder="Service photograph"></image-slot></sc-if>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+  </section>
+</sc-if>
+
+<!-- ============ JOBS ============ -->
+<sc-if value="{{ is.jobs }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:48px clamp(20px,5vw,56px) 96px;display:flex;flex-direction:column;gap:28px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;align-items:end;border:1px solid var(--color-divider);padding:20px">
+      <div class="field"><label>Keyword</label><input class="input" placeholder="Job title or skill" value="{{ fq }}" onChange="{{ setQ }}"></input></div>
+      <div class="field"><label>Destination</label><select class="input" value="{{ fCountry }}" onChange="{{ setCountry }}"><option value="">All countries</option><sc-for list="{{ countries }}" as="c" hint-placeholder-count="7"><option value="{{ c.name }}">{{ c.name }}</option></sc-for></select></div>
+      <div class="field"><label>Category</label><select class="input" value="{{ fCat }}" onChange="{{ setCat }}"><option value="">All categories</option><sc-for list="{{ industries }}" as="i" hint-placeholder-count="11"><option value="{{ i.name }}">{{ i.name }}</option></sc-for></select></div>
+      <div class="field"><label>Employment type</label><select class="input" value="{{ fType }}" onChange="{{ setType }}"><option value="">Any</option><option>Permanent</option><option>Contract</option><option>Temporary</option></select></div>
+      <button class="btn btn-ghost" onClick="{{ clearF }}">Clear filters</button>
+    </div>
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px">
+      <span><strong>{{ jobCount }}</strong> vacancies · sorted by newest</span>
+      
+    </div>
+    <div style="display:flex;flex-direction:column;border-top:1px solid var(--color-text)">
+      <sc-for list="{{ filteredJobs }}" as="j" hint-placeholder-count="5">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px 24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--color-divider)">
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase">{{ j.title }}</span>
+            <span style="font-size:13px;color:color-mix(in srgb,var(--color-text) 70%,transparent)">{{ j.employer }}</span>
+            <sc-if value="{{ j.sample }}" hint-placeholder-val="{{ false }}"><span class="tag tag-outline" style="align-self:start">Sample listing</span></sc-if><sc-if value="{{ j.isLive }}" hint-placeholder-val="{{ false }}"><span class="tag tag-accent" style="align-self:start">Now hiring</span></sc-if>
+          </div>
+          <div style="font-size:14px;display:flex;flex-direction:column;gap:4px"><span>{{ j.city }}, {{ j.country }}</span><span>{{ j.cat }} · {{ j.type }}</span></div>
+          <div style="font-size:14px;display:flex;flex-direction:column;gap:4px"><span>{{ j.exp }}</span><span>{{ j.salary }} · Posted {{ j.posted }}</span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button class="btn btn-secondary" onClick="{{ j.open }}">View details</button><button class="btn btn-primary" onClick="{{ j.apply }}">Apply now</button></div>
+        </div>
+      </sc-for>
+    </div>
+    <sc-if value="{{ noJobs }}" hint-placeholder-val="{{ false }}">
+      <div style="border:1px dashed var(--color-divider);padding:40px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center">
+        <span style="font-family:var(--font-heading);font-size:24px;text-transform:uppercase">No vacancies match these filters</span>
+        <span style="font-size:15px">Try widening your search, or submit your CV so we can contact you about future roles.</span>
+        <button class="btn btn-primary" onClick="{{ go.submitcv }}">Submit your CV</button>
+      </div>
+    </sc-if>
+  </section>
+</sc-if>
+
+<!-- ============ JOB DETAIL ============ -->
+<sc-if value="{{ is.job }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:56px clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:20px;font-size:16px;line-height:1.65;grid-column:span 1">
+      <sc-if value="{{ job.sample }}" hint-placeholder-val="{{ false }}"><span class="tag tag-outline" style="align-self:start">Sample listing — not a live vacancy</span></sc-if><sc-if value="{{ job.isLive }}" hint-placeholder-val="{{ false }}"><span class="tag tag-accent" style="align-self:start">Now hiring</span></sc-if>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase;margin:0">About the role</h2>
+      <p style="margin:0">{{ job.summary }}</p>
+      <sc-if value="{{ job.hasDuties }}" hint-placeholder-val="{{ false }}">
+        <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase;margin:0">Key responsibilities</h2>
+        <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{ job.duties }}" as="d" hint-placeholder-count="6"><li>{{ d }}</li></sc-for>
+        </ul>
+      </sc-if>
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase;margin:0">Requirements</h2>
+      <sc-if value="{{ job.hasReqs }}" hint-placeholder-val="{{ false }}">
+        <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{ job.reqs }}" as="r" hint-placeholder-count="4"><li>{{ r }}</li></sc-for>
+        </ul>
+      </sc-if>
+      <sc-if value="{{ job.hasBenefits }}" hint-placeholder-val="{{ false }}">
+        <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase;margin:0">Benefits</h2>
+        <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{ job.benefits }}" as="b" hint-placeholder-count="4"><li>{{ b }}</li></sc-for>
+        </ul>
+      </sc-if>
+      <sc-if value="{{ job.noReqs }}" hint-placeholder-val="{{ true }}">
+        <p style="margin:0">{{ job.exp }}. Relevant qualifications and, where applicable, professional registration in the destination country. Language requirements are confirmed by the employer.</p>
+      </sc-if>
+      <p style="margin:0;font-size:14px;color:color-mix(in srgb,var(--color-text) 75%,transparent)">Sponsorship, relocation and accommodation are not implied unless stated by the employer. Immigration decisions rest with the relevant authorities.</p>
+    </div>
+    <div class="card blueprint" style="position:relative;border:1px solid var(--color-divider);padding:28px;display:flex;flex-direction:column;gap:14px">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <sc-for list="{{ jobFacts }}" as="f" hint-placeholder-count="7">
+        <div style="display:flex;justify-content:space-between;gap:16px;font-size:15px;padding-bottom:12px;border-bottom:1px solid var(--color-divider)"><span style="color:color-mix(in srgb,var(--color-text) 70%,transparent)">{{ f.k }}</span><span style="font-weight:600;text-align:right">{{ f.v }}</span></div>
+      </sc-for>
+      <button class="btn btn-primary btn-block" onClick="{{ job.apply }}">Apply for this role</button>
+      <button class="btn btn-ghost btn-block" onClick="{{ go.jobs }}">← Back to vacancies</button>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ CANDIDATES ============ -->
+<sc-if value="{{ is.candidates }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:56px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px">
+      <sc-for list="{{ candTopics }}" as="t" hint-placeholder-count="4">
+        <div class="card blueprint" style="position:relative;border:1px solid var(--color-divider);padding:24px;display:flex;flex-direction:column;gap:10px">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase">{{ t.t }}</span>
+          <span style="font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--color-text) 78%,transparent)">{{ t.d }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:36px;text-transform:uppercase;margin:0">Working overseas: the general steps</h2>
+      <div style="display:flex;flex-direction:column;border-top:1px solid var(--color-text)">
+        <sc-for list="{{ overseas }}" as="o" hint-placeholder-count="6">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--color-divider)">
+            <span style="font-weight:600;font-size:16px">{{ o.t }}</span>
+            <span style="font-size:15px;line-height:1.55">{{ o.d }}</span>
+            <span><span class="tag tag-neutral">{{ o.who }}</span></span>
+          </div>
+        </sc-for>
+      </div>
+      <p style="margin:0;font-size:14px;max-width:80ch;color:color-mix(in srgb,var(--color-text) 75%,transparent)">This is general information only. Country-specific visa and immigration requirements must be checked against official government sources or with a qualified adviser.</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-primary" onClick="{{ go.jobs }}">Search vacancies</button><button class="btn btn-secondary" onClick="{{ go.submitcv }}">Submit your CV</button></div>
+  </section>
+</sc-if>
+
+<!-- ============ EMPLOYERS ============ -->
+<sc-if value="{{ is.employers }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:32px;text-transform:uppercase;margin:0">How we support employers</h2>
+      <div style="display:flex;flex-direction:column;border-top:1px solid var(--color-divider)">
+        <sc-for list="{{ stepsEmp }}" as="st" hint-placeholder-count="5">
+          <div style="display:grid;grid-template-columns:48px 1fr;padding:16px 0;border-bottom:1px solid var(--color-divider);font-size:16px;line-height:1.5"><span style="font-family:var(--font-heading);font-size:22px;color:var(--color-accent-700)">{{ st.n }}</span>{{ st.t }}</div>
+        </sc-for>
+      </div>
+      <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:3/2">
+        <sc-for list="{{ pic.emp }}" as="p" hint-placeholder-count="0"><div role="img" aria-label="{{ p.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ p.src }})"></div></sc-for><sc-if value="{{ nopic.emp }}" hint-placeholder-val="{{ true }}"><image-slot id="emp-photo" src="{{ slotSrc.emp }}" shape="rect" placeholder="Photograph — employer workplace or interview"></image-slot></sc-if>
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      </figure>
+    </div>
+    <div class="blueprint" style="position:relative;border:1px solid var(--color-divider);padding:32px;display:flex;flex-direction:column;gap:18px">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase">Recruitment enquiry</span>
+      <sc-if value="{{ sentEmp }}" hint-placeholder-val="{{ false }}">
+        <div style="border:1px solid var(--color-accent);background:var(--color-accent-100);padding:20px;display:flex;flex-direction:column;gap:6px"><strong>Enquiry received (prototype)</strong><span style="font-size:14px">In the live site this appears only after the server confirms the enquiry was stored. Reference: AY-E-0001 (sample).</span></div>
+      </sc-if>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+        <sc-for list="{{ empFields }}" as="f" hint-placeholder-count="12">
+          <div class="field"><label>{{ f.l }}</label><input class="input" placeholder="{{ f.p }}"></input></div>
+        </sc-for>
+      </div>
+      <div class="field"><label>Required skills, experience &amp; additional requirements</label><textarea class="input" rows="4"></textarea></div>
+      <label style="display:flex;gap:10px;font-size:14px;line-height:1.5"><input type="checkbox"></input><span>I have read the <a href="#" onClick="{{ go.privacy }}">privacy policy</a> and consent to my details being used to respond to this enquiry.</span></label>
+      <button class="btn btn-primary" onClick="{{ sendEmp }}">Submit enquiry</button>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ SUBMIT CV / APPLY ============ -->
+<sc-if value="{{ isForm }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:880px;margin:0 auto;padding:56px clamp(20px,5vw,56px) 96px">
+    <div class="blueprint" style="position:relative;border:1px solid var(--color-divider);padding:clamp(20px,4vw,40px);display:flex;flex-direction:column;gap:18px">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <sc-if value="{{ sentCv }}" hint-placeholder-val="{{ false }}">
+        <div style="border:1px solid var(--color-accent);background:var(--color-accent-100);padding:20px;display:flex;flex-direction:column;gap:6px"><strong>Application received (prototype)</strong><span style="font-size:14px">Shown only after the server confirms processing. Your reference: AY-C-0001 (sample).</span></div>
+      </sc-if>
+      <div class="field"><label>Applying for</label><input class="input" value="{{ applyingFor }}" readOnly="{{ true }}"></input></div>
+      <div style="display:flex;flex-direction:column;gap:12px;padding:20px;background:var(--color-accent-100);border:1px solid var(--color-accent-200)">
+        <strong style="font-size:16px">Apply quickly on WhatsApp or by email</strong>
+        <span style="font-size:14px;line-height:1.55">The job is already filled in. Add your details and attach your CV (PDF or Word).</span>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+          <a class="btn btn-primary" href="{{ applyWa }}" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">Apply on WhatsApp</a>
+          <a class="btn btn-secondary" href="{{ applyMail }}" style="text-decoration:none;text-align:center">Apply by email</a>
+        </div>
+        <span style="font-size:13px;color:color-mix(in srgb,var(--color-text) 72%,transparent)">WhatsApp +971 52 136 3917 · Email contact@ardineandyami.com</span>
+      </div>
+      <span style="font-size:14px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-accent-700)">Or apply with the form below</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px">
+        <sc-for list="{{ cvFields }}" as="f" hint-placeholder-count="10">
+          <div class="field"><label>{{ f.l }}</label><input class="input" placeholder="{{ f.p }}"></input></div>
+        </sc-for>
+      </div>
+      <div class="field"><label>CV / résumé (PDF or DOCX, max 5 MB)</label><div style="border:1px dashed var(--color-divider);padding:28px;text-align:center;font-size:14px">Drag a file here or <a href="#">browse</a></div></div>
+      <div class="field"><label>Cover letter (optional)</label><textarea class="input" rows="4"></textarea></div>
+      <label style="display:flex;gap:10px;font-size:14px;line-height:1.5"><input type="checkbox"></input><span>I have read the <a href="#" onClick="{{ go.privacy }}">privacy notice</a> and consent to my information being processed for recruitment purposes.</span></label>
+      <button class="btn btn-primary" onClick="{{ sendCv }}">Submit application</button>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ COUNTRY ============ -->
+<sc-if value="{{ is.country }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:start">
+    <figure class="blueprint" style="margin:0;position:relative;aspect-ratio:4/3">
+      <sc-for list="{{ ctryImgList }}" as="ci" hint-placeholder-count="0"><div role="img" aria-label="{{ ci.alt }}" style="position:absolute;inset:0;background:center / cover no-repeat url({{ ci.src }})"></div></sc-for><sc-if value="{{ ctryNoImg }}" hint-placeholder-val="{{ true }}"><image-slot id="{{ ctry.imgId }}" shape="rect" placeholder="{{ ctry.imgHint }}"></image-slot></sc-if>
+      <sc-if value="{{ ctryCredit }}" hint-placeholder-val="{{ false }}"><figcaption style="position:absolute;right:0;bottom:-24px;font-size:11px;color:var(--color-neutral-700)">Photo: Wikimedia Commons</figcaption></sc-if>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <span class="tag tag-neutral" style="align-self:start">General information — verify with official sources</span>
+      <sc-for list="{{ ctryFacts }}" as="f" hint-placeholder-count="3">
+        <div style="display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--color-divider);padding-top:16px">
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase">{{ f.k }}</span>
+          <span style="font-size:16px;line-height:1.6">{{ f.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+  <section style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,56px) 96px;display:flex;flex-direction:column;gap:24px">
+    <h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:36px;text-transform:uppercase;margin:0;border-bottom:1px solid var(--color-text);padding-bottom:12px">Current vacancies in {{ ctry.name }}</h2>
+    <sc-for list="{{ ctryJobs }}" as="j" hint-placeholder-count="2">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid var(--color-divider)">
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:var(--font-heading);font-size:22px;text-transform:uppercase">{{ j.title }}</span><span style="font-size:14px">{{ j.city }} · {{ j.type }}<sc-if value="{{ j.sample }}" hint-placeholder-val="{{ false }}"> · Sample listing</sc-if></span></div>
+        <div style="display:flex;gap:8px"><button class="btn btn-secondary" onClick="{{ j.open }}">View details</button><button class="btn btn-primary" onClick="{{ j.apply }}">Apply now</button></div>
+      </div>
+    </sc-for>
+    <sc-if value="{{ noCtryJobs }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:15px">No vacancies are currently advertised for {{ ctry.name }}. <a href="#" onClick="{{ go.submitcv }}">Submit your CV</a> to be considered for future roles.</p></sc-if>
+  </section>
+</sc-if>
+
+<!-- ============ OFFICES ============ -->
+<sc-if value="{{ is.offices }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px">
+    <sc-for list="{{ offices }}" as="o" hint-placeholder-count="5">
+      <div class="card blueprint" style="position:relative;border:1px solid var(--color-divider);padding:28px;display:flex;flex-direction:column;gap:12px">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">{{ o.role }}</span>
+        <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:30px;text-transform:uppercase">{{ o.country }}</span>
+        <div style="display:flex;flex-direction:column;gap:6px;font-size:14px;border-top:1px solid var(--color-divider);padding-top:12px;color:color-mix(in srgb,var(--color-text) 75%,transparent)"><span>{{ o.address }}</span><sc-if value="{{ o.hasTel }}" hint-placeholder-val="{{ true }}"><span>{{ o.tel }}</span></sc-if><span>{{ o.email }}</span></div>
+      </div>
+    </sc-for>
+  </section>
+</sc-if>
+
+<!-- ============ CONTACT ============ -->
+<sc-if value="{{ is.contact }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:1280px;margin:0 auto;padding:72px clamp(20px,5vw,56px) 96px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <button class="btn btn-secondary" style="align-self:start" onClick="{{ go.submitcv }}">I'm a candidate — submit CV</button>
+      <button class="btn btn-secondary" style="align-self:start" onClick="{{ go.employers }}">I'm an employer — hiring enquiry</button>
+      <div style="display:flex;flex-direction:column;border-top:1px solid var(--color-divider)">
+        <button onClick="{{ openMail }}" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--color-divider);color:var(--color-text)" style-hover="color:var(--color-accent-700)"><span style="width:52px;height:52px;flex:none;border:1px solid var(--color-divider);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span><span style="display:flex;flex-direction:column;gap:4px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Email</span>
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:26px">contact@ardineandyami.com</span></span>
+        </button>
+        <button onClick="{{ openWa }}" style="all:unset;cursor:pointer;display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--color-divider);color:var(--color-text)" style-hover="color:var(--color-accent-700)"><span style="width:52px;height:52px;flex:none;border:1px solid var(--color-divider);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1FA855" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path><path d="M9.5 9.2c0 2.6 2.7 5.3 5.3 5.3l.9-1.4-1.6-.8-.7.7c-.9-.4-1.9-1.4-2.3-2.3l.7-.7-.8-1.6z"></path></svg></span><span style="display:flex;flex-direction:column;gap:4px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">WhatsApp</span>
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:26px">+971 52 136 3917</span></span>
+        </button>
+        <a href="tel:+971521363917" style="display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--color-divider);color:var(--color-text);text-decoration:none" style-hover="color:var(--color-accent-700)"><span style="width:52px;height:52px;flex:none;border:1px solid var(--color-divider);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span><span style="display:flex;flex-direction:column;gap:4px">
+          <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Call us</span>
+          <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:26px">+971 52 136 3917</span></span>
+        </a>
+      </div>
+    </div>
+    <div class="blueprint" style="position:relative;border:1px solid var(--color-divider);padding:32px;display:flex;flex-direction:column;gap:14px">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="display:flex;flex-direction:column;gap:8px;padding-bottom:16px;border-bottom:1px solid var(--color-divider)">
+        <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:26px;text-transform:uppercase;line-height:1.1">Send us a message</span>
+        <span style="font-size:15px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 80%,transparent)">Our team responds to email enquiries within one to two business days. For a faster response, message us on WhatsApp at <a href="https://wa.me/971521363917" target="_blank" rel="noopener" style="font-weight:600">+971 52 136 3917</a>.</span>
+      </div>
+      <div class="field"><label>Name</label><input class="input"></input></div>
+      <div class="field"><label>Email</label><input class="input" type="email"></input></div>
+      <div class="field"><label>Subject</label><input class="input"></input></div>
+      <div class="field"><label>Message</label><textarea class="input" rows="5"></textarea></div>
+      <button class="btn btn-primary" style="align-self:start">Send message</button>
+    </div>
+  </section>
+</sc-if>
+
+<!-- ============ LEGAL ============ -->
+<sc-if value="{{ is.legal }}" hint-placeholder-val="{{ false }}">
+  <section style="max-width:760px;margin:0 auto;padding:56px clamp(20px,5vw,56px) 96px;display:flex;flex-direction:column;gap:20px;font-size:16px;line-height:1.7">
+    <div style="border:1px dashed var(--color-divider);padding:20px;font-size:14px">Placeholder — final text must be drafted for Ardine &amp; Yami's legal entity and reviewed by a qualified adviser.</div>
+    <sc-for list="{{ legalSections }}" as="l" hint-placeholder-count="4">
+      <div style="display:flex;flex-direction:column;gap:6px"><h2 style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:24px;text-transform:uppercase;margin:0">{{ l }}</h2><p style="margin:0;color:color-mix(in srgb,var(--color-text) 75%,transparent)">Content to be supplied.</p></div>
+    </sc-for>
+  </section>
+</sc-if>
+</main>
+
+<sc-if value="{{ waOpen }}" hint-placeholder-val="{{ false }}">
+  <div class="dialog-backdrop" onClick="{{ closeWa }}" style="position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px">
+    <div class="dialog blueprint" role="dialog" aria-modal="true" aria-label="Chat on WhatsApp" onClick="{{ stop }}" style="position:relative;width:min(100%,440px);display:flex;flex-direction:column;gap:16px;background:var(--color-bg);padding:28px;border:1px solid var(--color-divider);box-shadow:var(--shadow-lg)">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+        <div style="display:flex;flex-direction:column;gap:4px">
+          <span style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1FA855" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path><path d="M9.5 9.2c0 2.6 2.7 5.3 5.3 5.3l.9-1.4-1.6-.8-.7.7c-.9-.4-1.9-1.4-2.3-2.3l.7-.7-.8-1.6z"></path></svg>WhatsApp</span>
+          <span class="dialog-title" style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase">Chat with our team</span>
+        </div>
+        <button class="btn btn-ghost" onClick="{{ closeWa }}" aria-label="Close">✕</button>
+      </div>
+      <div class="dialog-body" style="display:flex;flex-direction:column;gap:14px;font-size:15px;line-height:1.55">
+        <span>+971 52 136 3917 · Replies during UAE office hours.</span>
+        <div class="field"><label>I am a</label><select class="input" value="{{ waWho }}" onChange="{{ setWaWho }}"><option>Candidate</option><option>Employer</option><option>Other</option></select></div>
+        <div class="field"><label>Message</label><textarea class="input" rows="3" value="{{ waMsg }}" onChange="{{ setWaMsg }}"></textarea></div>
+      </div>
+      <div class="dialog-actions" style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
+        <button class="btn btn-secondary" onClick="{{ closeWa }}">Cancel</button>
+        <a class="btn btn-primary" href="{{ waLink }}" target="_blank" rel="noopener" style="text-decoration:none">Open WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ mailOpen }}" hint-placeholder-val="{{ false }}">
+  <div class="dialog-backdrop" onClick="{{ closeMail }}" style="position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px">
+    <div class="dialog blueprint" role="dialog" aria-modal="true" aria-label="Email us" onClick="{{ stop }}" style="position:relative;width:min(100%,480px);display:flex;flex-direction:column;gap:16px;background:var(--color-bg);padding:28px;border:1px solid var(--color-divider);box-shadow:var(--shadow-lg)">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+        <div style="display:flex;flex-direction:column;gap:4px">
+          <span style="display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>Email</span>
+          <span class="dialog-title" style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:28px;text-transform:uppercase">Write to our team</span>
+        </div>
+        <button class="btn btn-ghost" onClick="{{ closeMail }}" aria-label="Close">✕</button>
+      </div>
+      <div class="dialog-body" style="display:flex;flex-direction:column;gap:14px;font-size:15px;line-height:1.55">
+        <span>contact@ardineandyami.com · We aim to reply within two working days.</span>
+        <div class="field"><label>I am a</label><select class="input" value="{{ mailWho }}" onChange="{{ setMailWho }}"><option>Candidate</option><option>Employer</option><option>Other</option></select></div>
+        <div class="field"><label>Subject</label><input class="input" value="{{ mailSubj }}" onChange="{{ setMailSubj }}"></input></div>
+        <div class="field"><label>Message</label><textarea class="input" rows="4" value="{{ mailMsg }}" onChange="{{ setMailMsg }}"></textarea></div>
+      </div>
+      <div class="dialog-actions" style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
+        <button class="btn btn-secondary" onClick="{{ closeMail }}">Cancel</button>
+        <a class="btn btn-primary" href="{{ mailLink }}" style="text-decoration:none">Open email app</a>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<footer style="border-top:1px solid var(--color-text);margin-top:0">
+  <div style="max-width:1280px;margin:0 auto;padding:64px clamp(20px,5vw,56px) 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:40px">
+    <div style="display:flex;flex-direction:column;gap:12px;grid-column:span 1">
+      <img src="ardine-yami-logo.png" alt="Ardine &amp; Yami" style="width:140px;height:140px;display:block;mix-blend-mode:multiply"></img>
+      <span style="font-size:14px;line-height:1.6;color:color-mix(in srgb,var(--color-text) 75%,transparent)">International recruitment. Head office: United Arab Emirates.</span>
+      <a href="#" onClick="{{ go.submitcv }}" style="font-size:14px;font-weight:600">Submit your CV →</a>
+      <a href="#" onClick="{{ go.employers }}" style="font-size:14px;font-weight:600">Employer enquiry →</a>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+      <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Quick links</span>
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="8"><a href="#" onClick="{{ n.go }}">{{ n.label }}</a></sc-for>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+      <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Services</span>
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="12"><a href="#" onClick="{{ s.open }}">{{ s.name }}</a></sc-for>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+      <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Destinations</span>
+      <sc-for list="{{ countries }}" as="c" hint-placeholder-count="7"><a href="#" onClick="{{ c.open }}">{{ c.name }}</a></sc-for>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
+      <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;color:var(--color-accent-700)">Offices</span>
+      <sc-for list="{{ offices }}" as="o" hint-placeholder-count="5"><span>{{ o.country }} · {{ o.role }}</span></sc-for>
+    </div>
+  </div>
+  <div style="max-width:1280px;margin:0 auto;padding:24px clamp(20px,5vw,56px);border-top:1px solid var(--color-divider);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <span style="font-family:var(--font-heading);font-weight:var(--font-heading-weight);font-size:22px;text-transform:uppercase">Follow us for updates</span>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="https://www.facebook.com/ardineandyami" target="_blank" rel="noopener" aria-label="Facebook" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--color-divider);color:var(--color-text);text-decoration:none;font-size:14px;font-weight:600" style-hover="border-color:var(--color-accent);background:var(--color-accent-100)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0866FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Facebook</a>
+      <a href="https://www.instagram.com/ardineandyami" target="_blank" rel="noopener" aria-label="Instagram" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--color-divider);color:var(--color-text);text-decoration:none;font-size:14px;font-weight:600" style-hover="border-color:var(--color-accent);background:var(--color-accent-100)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E4405F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>Instagram</a>
+      <a href="https://www.tiktok.com/@ardineandyami" target="_blank" rel="noopener" aria-label="TikTok" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--color-divider);color:var(--color-text);text-decoration:none;font-size:14px;font-weight:600" style-hover="border-color:var(--color-accent);background:var(--color-accent-100)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>TikTok</a>
+    </div>
+  </div>
+  <div style="max-width:1280px;margin:0 auto;padding:20px clamp(20px,5vw,56px) 40px;border-top:1px solid var(--color-divider);display:flex;flex-wrap:wrap;gap:12px 24px;font-size:13px;color:color-mix(in srgb,var(--color-text) 70%,transparent)">
+    <span>© 2026 Ardine &amp; Yami. Registration and licence details to be confirmed.</span>
+    <a href="#" onClick="{{ go.privacy }}">Privacy policy</a><a href="#" onClick="{{ go.terms }}">Terms &amp; conditions</a><a href="#" onClick="{{ go.cookies }}">Cookie policy</a>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7600}}'>
+const COUNTRIES=[
+ ['united-kingdom','United Kingdom','GB','Healthcare, hospitality, logistics and skilled trades.',['Healthcare & nursing','Hospitality','Transport & logistics','Skilled trades'],'English. Some roles and visa routes require evidence of English ability.'],
+ ['australia','Australia','AU','Construction, agriculture, healthcare and engineering.',['Construction','Agriculture','Healthcare & nursing','Engineering'],'English. Skills assessment by a relevant body may be required for some occupations.'],
+ ['canada','Canada','CA','Skilled trades, logistics, manufacturing and care.',['Skilled trades','Transport & logistics','Manufacturing','Healthcare & nursing'],'English and/or French depending on province and role.'],
+ ['germany','Germany','DE','Engineering, healthcare, IT and manufacturing.',['Engineering','Healthcare & nursing','Information technology','Manufacturing'],'German is commonly required; level depends on the role. Qualification recognition may apply.'],
+ ['new-zealand','New Zealand','NZ','Agriculture, construction, hospitality and healthcare.',['Agriculture','Construction','Hospitality','Healthcare & nursing'],'English.'],
+ ['france','France','FR','Hospitality, agriculture, construction and logistics.',['Hospitality','Agriculture','Construction','Transport & logistics'],'French is usually required for most roles.'],
+ ['spain','Spain','ES','Hospitality, agriculture and logistics.',['Hospitality','Agriculture','Transport & logistics'],'Spanish is usually required; some hospitality roles accept English.'],
+ ['united-arab-emirates','United Arab Emirates','AE','Hospitality, construction, healthcare and logistics.',['Hospitality','Construction','Healthcare & nursing','Transport & logistics'],'English widely used at work; Arabic an advantage for some roles.'],
+ ['saudi-arabia','Saudi Arabia','SA','Construction, engineering, healthcare and hospitality.',['Construction','Engineering','Healthcare & nursing','Hospitality'],'English common in many sectors; Arabic an advantage.'],
+ ['qatar','Qatar','QA','Hospitality, construction, facilities and logistics.',['Hospitality','Construction','Transport & logistics','Skilled trades'],'English widely used at work; Arabic an advantage.'],
+ ['kuwait','Kuwait','KW','Healthcare, engineering, oil & gas support and trades.',['Healthcare & nursing','Engineering','Skilled trades'],'English common in many workplaces; Arabic an advantage.'],
+ ['bahrain','Bahrain','BH','Hospitality, finance, healthcare and trades.',['Hospitality','Finance & accounting','Healthcare & nursing','Skilled trades'],'English widely used at work.'],
+ ['oman','Oman','OM','Construction, hospitality, logistics and engineering.',['Construction','Hospitality','Transport & logistics','Engineering'],'English common in many sectors; Arabic an advantage.']
+].map(([slug,name,code,short,cats,lang])=>({slug,name,code,short,cats,lang,imgId:'country-'+slug,imgHint:'Location photograph — '+name}));
+const SERVICES=[
+ ['international-recruitment','International Recruitment','Sourcing qualified candidates across borders for employers in our destination markets.','We source candidates from our network across multiple regions and match them with employers abroad. We handle the briefing, sourcing, screening and interview coordination, and keep both sides informed until the agreed start.'],
+ ['permanent','Permanent Recruitment','Long-term hires, from role definition through to shortlist and offer.','For long-term hires we work from a clear role brief, search our candidate pool and wider network, screen for experience and fit, and present a focused shortlist for the employer to interview and select.'],
+ ['temporary-contract','Temporary & Contract','Flexible staffing for seasonal peaks, projects and fixed-term needs.','Flexible staffing for seasonal peaks, projects and fixed-term needs. We agree the duration, numbers and start dates up front, then source and screen candidates ready to start when you need them.'],
+ ['executive-search','Executive Search','Discreet, research-led search for senior and leadership appointments.','A discreet, research-led search for senior and leadership roles. We map the market, approach suitable candidates in confidence and manage the process through to offer.'],
+ ['skilled-trades','Skilled & Technical','Electricians, welders, mechanics, technicians and other trades.','Electricians, welders, mechanics, technicians and other skilled trades. We check trade experience, certificates and licences relevant to the destination country before introducing candidates.'],
+ ['healthcare','Healthcare','Nurses, carers and allied health professionals for clinical and care settings.','Nurses, carers and allied health professionals for hospitals, clinics and care settings. We screen qualifications and experience and guide candidates on the registration steps the destination country requires.'],
+ ['engineering','Engineering & Construction','Engineers, site supervisors and construction workforce.','Engineers, site supervisors and construction workforce for projects of every size. We match candidates on discipline, project experience and the safety credentials the role requires.'],
+ ['hospitality','Hospitality','Chefs, front-of-house and housekeeping teams for hotels and restaurants.','Chefs, front-of-house, housekeeping and hotel operations teams. We assess experience in comparable venues and coordinate interviews, including practical trials where employers request them.'],
+ ['logistics','Logistics & Driving','Drivers, warehouse operatives and supply-chain roles.','Drivers, warehouse operatives and supply-chain roles. We verify licences and experience and match candidates to the vehicle types, shift patterns and locations each employer needs.'],
+ ['agriculture','Agriculture','Farm, horticulture and food-production workers.','Farm, horticulture and food-production workers, including seasonal roles. We confirm practical experience and availability for the season and coordinate start dates with the employer.'],
+ ['manufacturing','Manufacturing','Production, machine operation and quality roles.','Production, machine operation and quality roles. We match candidates on the equipment, processes and quality standards they have worked with.'],
+ ['business-admin-hr','Business, Admin & HR','Administrative, HR and operations support professionals.','Administrative, HR and operations support professionals. We assess the systems, language skills and experience each role requires and present candidates ready to contribute from day one.']
+].map(([slug,name,desc,long],i)=>({slug,name,desc,long,num:String(i+1).padStart(2,'0'),imgId:'service-'+slug}));
+const INDUSTRIES=['Healthcare & nursing','Engineering','Construction','Hospitality','Transport & logistics','Manufacturing','Agriculture','Information technology','Finance & accounting','Business administration','Skilled trades','Teaching & education'];
+const OFFICES=[['United Arab Emirates','Head office'],['India','Regional office'],['United Kingdom','Regional office'],['Australia','Regional office']].map(([country,role])=>({country,role,tel:country==='United Arab Emirates'?'Telephone: +971 52 136 3917':'',hasTel:country==='United Arab Emirates',email:'Email: '+({'United Arab Emirates':'contact@ardineandyami.com','India':'info@ardineandyami.in','United Kingdom':'info@ardineandyami.co.uk','Australia':'info@ardineandyami.com.au'})[country],address:({'United Arab Emirates':'Al Diwan Tower, 5th Floor, Madinat Zayed, Al Diwan, Abu Dhabi, United Arab Emirates','India':'First Floor, 90A, Sarai Jullena, New Delhi, Delhi 110025, India','United Kingdom':'20-22 Wenlock Rd, London N1 7GU, United Kingdom','Australia':'159 Livingstone Rd, Marrickville NSW 2204, Australia'})[country]||'Address to be confirmed'}));
+const JOBS=[
+ {id:'s8',live:true,title:'Graduate Nurse',employer:'Healthcare facility · 30 vacancies',country:'Canada',city:'Baie-Comeau, QC',cat:'Healthcare & nursing',type:'Permanent',salary:'CAD 31.03–54.98 per hour (negotiable)',hours:'37.5–38.25 hours per week',yearly:'Approx. CAD 60,500–109,400 per year',exp:'1 to 7 months experience; Bachelor’s degree',posted:'4 Dec 2026',d:0,
+  summary:'Permanent, full-time on-site nursing roles in hospitals, clinics and homes for the aged in Baie-Comeau, Quebec. There are 30 vacancies, starting as soon as possible. Hours are 37.5 to 38.25 per week across day, evening, night, weekend and on-call shifts, with overtime available. Pay is CAD 31.03 to 54.98 per hour, to be negotiated. Relocation costs are not covered by the employer, so candidates must be willing to relocate.',
+  duties:['Assess patients to identify appropriate nursing interventions.','Provide nursing care.','Address and document symptoms and changes in patients’ conditions.','Dispense and administer medications and treatments as prescribed by a physician.','Work with the interdisciplinary health team to plan, implement, coordinate and evaluate patient care with patients and their families.','Deliver health education programmes.','Supervise licensed practical nurses and other nursing staff.'],
+  reqs:['Bachelor’s degree in nursing.','Licensure as a Registered Nurse by the provincial or territorial authority.','1 to 7 months of experience.','English: IELTS 5+. French is optional.','Criminal record check.','Able to work in a fast-paced environment with a large workload, under pressure and standing for long periods.','Client-focused, organised, reliable, a team player with strong interpersonal skills.'],
+  benefits:['Health: dental, vision, health care plan and disability benefits.','Financial: as per collective agreement, including bonus, group and life insurance, night shift premium and pension plan.','Long term: long-term care insurance, maternity and parental benefits.','Other: employer-paid learning and training, wellness programme.']},
+ {id:'s15',live:true,title:'Registered Nurse — Community Health',employer:'NSW Health local health district',country:'Australia',city:'Kempsey, South West Rocks, Nambucca & Macksville, NSW',cat:'Healthcare & nursing',type:'Permanent',salary:'AUD 41.22–57.88 per hour',hours:'Varied',visa:'Visa sponsorship available',closes:'14 Dec 2026',exp:'Registered Nurse with community health experience',posted:'4 Dec 2026',d:0,
+  summary:'Registered Nurse roles in community health across Kempsey, South West Rocks, Nambucca and Macksville on the Mid North Coast of New South Wales. You will practise and promote safe, efficient and effective nursing care, supporting people to achieve the best possible health outcomes while remaining in their homes and communities. The work spans community and clinic settings and involves travel between locations. Pay is AUD 41.22 to 57.88 per hour under the NSW Health State Awards, with varied hours. A talent pool may be created for future roles, valid for 18 months. Visa sponsorship is available for suitable overseas candidates.',
+  duties:['Provide safe and efficient nursing care to maximise client outcomes.','Plan, coordinate and evaluate patient care within a multidisciplinary team.','Manage clients with complex health needs in the community, promoting independence, wellbeing and quality of life.','Assist, support and guide the education and development of Enrolled Nurses, student nurses and fellow Registered Nurses.','Promote evidence-based practice and continuous quality improvement.','Work collaboratively and communicate effectively with clients, carers, GPs, inpatient services and other health professionals.','Practise in line with the Nursing and Midwifery Board of Australia’s professional standards and the NSW Health Code of Conduct.'],
+  reqs:['Current registration with the Nursing and Midwifery Board of Australia (NMBA).','Overseas candidates: visa sponsorship is available for suitable applicants; eligibility is confirmed by the employer and the Australian immigration authorities.','Demonstrated nursing skills, knowledge and ability in a community setting.','Strong clinical problem-solving and assessment skills.','Effective written, verbal and interpersonal communication, including confident use of IT for clinical documentation.','Valid NSW driver licence and able to travel between community locations.','Category A vaccination compliance, as required by NSW Health.','May be required to wear a fitted respirator, which requires no facial hair (support is available for religious or health reasons).'],
+  benefits:['Pay set by the NSW Health State Awards.','Free relocation guidance for people moving to regional NSW through the NSW Government’s Welcome Experience service.','Inclusive employer that welcomes applicants of all backgrounds and offers adjustments during recruitment.','Talent pool: suitable applicants may be considered for future roles for 18 months.']},
+ {id:'s30',live:true,title:'Primary Teacher — January 2027',employer:'British curriculum school (BSO Outstanding)',country:'United Arab Emirates',city:'Abu Dhabi',cat:'Teaching & education',type:'Contract',salary:'Competitive, tax-free',hours:'Full time, fixed term · starts 4 Jan 2027',visa:'Visa arranged by the school',closes:'17 Dec 2026',exp:'Teaching the English National Curriculum; PGCE/QTS',posted:'4 Dec 2026',d:0,
+  summary:'Experienced, passionate Primary Teachers are needed from January 2027 at a well-established British curriculum school in Abu Dhabi, rated Outstanding (BSO) and Very Good by ADEK in 2024/25. With 45 years of history, over 50 nationalities and a long waiting list, the school offers the English National Curriculum alongside Arabic from FS1 to Year 7, with a strong focus on AI-driven learning and pastoral care. The role is full time on a fixed-term contract, starting 4 January 2027, with a competitive tax-free salary, furnished accommodation and a visa arranged by the school. Interviews are held in Abu Dhabi or online, and recruitment may begin before the closing date, so early applications are encouraged.',
+  duties:['Deliver engaging, well-structured lessons in line with the English National Curriculum.','Create a positive, inclusive and stimulating learning environment that supports student progress.','Use effective assessment to monitor, track and report on student attainment and progress.','Contribute to planning, curriculum development and collaborative year-group work.','Support students’ pastoral needs and promote the school’s values and behaviour expectations.','Communicate regularly with parents on student achievements and areas for development.','Take part in school events, professional development and wider school initiatives.'],
+  reqs:['Fluent English speaker.','Bachelor’s degree in Education or a relevant subject, with PGCE / QTS or an equivalent teaching qualification.','Experience teaching the English National Curriculum, preferably in an international setting.','Strong classroom management skills and commitment to student wellbeing.','Excellent communication, teamwork and organisational skills.','To apply: a CV of no more than 2 pages with a recent professional photo in the top right-hand corner, plus a scanned degree certificate.','All appointments are subject to safer recruitment checks, including identity verification, references, criminal background and child protection screening.'],
+  benefits:['Competitive, tax-free salary.','Furnished accommodation.','Annual return air ticket or allowance.','Comprehensive medical and life insurance.','End-of-service gratuity.','Visa arranged by the school.','Professional development through British Schools in the Middle East (BSME).']},
+ {id:'s31',live:true,title:'Primary Inclusion Teacher — January 2027',employer:'International school (new campus)',country:'United Arab Emirates',city:'Dubai',cat:'Teaching & education',type:'Permanent',salary:'Excellent, tax-free',hours:'Full time · starts 4 Jan 2027',visa:'Overseas hires welcome · relocation allowance',closes:'15 Dec 2026',exp:'B.Ed + SENCO qualification; ASDAN experience',posted:'4 Dec 2026',d:0,
+  summary:'An outstanding Primary Inclusion Teacher is needed for a January 2027 start at an international school on a newly built, state-of-the-art campus in a prime Dubai location. You will help every student believe they can and will succeed, using technology to enrich learning and contributing to the extra-curricular programme and wider campus life. The role is full time and permanent, with an excellent tax-free salary, furnished accommodation and a relocation allowance for overseas appointments. Interviews are held in Dubai or by video call, only shortlisted candidates are contacted, and the school may appoint before the closing date, so early applications are encouraged.',
+  duties:['Support and inspire every student, including those with special educational needs, to succeed.','Apply the best global educational practices in inclusive teaching.','Use apps and technology to extend and enrich each student’s learning.','Provide enriched learning opportunities in and out of the classroom.','Contribute to the extra-curricular activities (ECA) programme and wider campus life.','Act as a role model who embodies the school’s core values.'],
+  reqs:['Bachelor’s degree in Education, with a SENCO qualification or equivalent (essential).','Experience with ASDAN.','Strong academic background and work ethic.','Tech-savvy and confident using educational apps and technology.','Excellent communication, organisation and interpersonal skills.','Dynamic and enthusiastic.','All appointments are subject to background checks, including references, proof of qualifications, identification and police checks (including overseas checks).'],
+  benefits:['Excellent tax-free salary.','Furnished accommodation.','Relocation allowance (overseas appointments only).','Medical insurance.','Annual air ticket and paid vacations.','Tuition fee concession for up to 2 children.','State-of-the-art facilities on a newly built campus.','Excellent professional development within a supportive team.']},
+ {id:'s32',live:true,title:'Biology Teacher — August 2027',employer:'International school (BSO accredited)',country:'United Arab Emirates',city:'Dubai',cat:'Teaching & education',type:'Permanent',salary:'Competitive, tax-free',hours:'Full time · starts August 2027',visa:'Overseas hires welcome · relocation allowance',closes:'29 Dec 2026',exp:'Biology degree + PGCE/QTS; KS3 to A Level',posted:'4 Dec 2026',d:0,
+  summary:'Due to continued growth, a BSO-accredited international school in Dubai is appointing outstanding Biology Teachers to its Secondary Science department from August 2027. You will teach Biology from Key Stage 3 to IGCSE/GCSE and A Level, and help shape an ambitious, improving department. The role is full time and permanent, with a competitive tax-free salary, furnished accommodation and a relocation allowance for overseas appointments. Middle leaders and early career teachers (NQTs/ECTs) are welcome. Interviews are held in Dubai or by video call for overseas candidates; only shortlisted candidates are contacted and the school may appoint before the closing date.',
+  duties:['Teach Biology across Key Stage 3, IGCSE/GCSE and A Level.','Build deep conceptual understanding and connect biology to health, the environment and real-world issues.','Lead safe, purposeful practical work and develop investigative and mathematical skills.','Prepare students for external exams, including required practicals, fieldwork and the A Level practical endorsement.','Adapt teaching for SEND, EAL and the most able so every learner makes strong progress.','Act as a form tutor, work with parents and contribute to extra-curricular activities such as science or eco clubs.'],
+  reqs:['Degree in Biology or a related subject.','Recognised teaching qualification (PGCE/PGDE, B.Ed or equivalent), plus QTS or equivalent.','Able to teach Biology at Key Stage 3, IGCSE/GCSE and A Level.','Track record of good to outstanding teaching and strong exam results.','Excellent communication skills.','Desirable: international or EAL experience, and confidence with classroom technology.','Early career teachers welcome: years taught at this BSO-accredited school count towards QTS.','All appointments are subject to pre-employment checks, including identity, qualifications, full employment history, references and police clearance from every country you have lived or worked in.'],
+  benefits:['Competitive tax-free salary.','Furnished accommodation.','Relocation allowance (overseas appointments).','Medical insurance.','Annual return flights and paid holidays.','Tuition fee concession for up to 2 children.','End-of-service gratuity.','High-quality professional development and clear career routes, including middle leadership.']},
+ {id:'s33',live:true,title:'English Teacher — August 2027',employer:'International school (BSO accredited)',country:'United Arab Emirates',city:'Dubai',cat:'Teaching & education',type:'Permanent',salary:'Competitive, tax-free',hours:'Full time · starts August 2027',visa:'Overseas hires welcome · relocation allowance',closes:'29 Dec 2026',exp:'English degree + PGCE/QTS; KS3 to IGCSE',posted:'4 Dec 2026',d:0,
+  summary:'Due to continued growth, a BSO-accredited international school in Dubai is appointing outstanding English Teachers to its Secondary English department from August 2027. You will teach English Language and Literature from Key Stage 3 to IGCSE/GCSE and, depending on experience, A Level, and help shape an ambitious, improving department. The role is full time and permanent, with a competitive tax-free salary, furnished accommodation and a relocation allowance for overseas appointments. Middle leaders and early career teachers (NQTs/ECTs) are welcome. Interviews are held in Dubai or by video call for overseas candidates; only shortlisted candidates are contacted and the school may appoint before the closing date.',
+  duties:['Teach English Language and Literature across Key Stage 3, Key Stage 4 (IGCSE/GCSE) and, depending on experience, A Level.','Inspire a love of reading and build a strong reading culture.','Develop analytical, creative and spoken language skills, and prepare students for exams and coursework.','Adapt teaching for SEND, EAL and the most able, and support whole-school literacy.','Act as a form tutor, work with parents and contribute to extra-curricular activities such as debating or book clubs.'],
+  reqs:['Degree in English or a related subject.','Recognised teaching qualification (PGCE/PGDE, B.Ed or equivalent), plus QTS or equivalent.','Able to teach English at Key Stage 3 and IGCSE/GCSE; A Level experience preferred but not essential.','Track record of good to outstanding teaching and strong exam results.','Excellent communication skills.','Desirable: international or EAL experience, and confidence with classroom technology.','Early career teachers welcome: years taught at this BSO-accredited school count towards QTS.','All appointments are subject to pre-employment checks, including identity, qualifications, full employment history, references and police clearance from every country you have lived or worked in.'],
+  benefits:['Competitive tax-free salary.','Furnished accommodation.','Relocation allowance (overseas appointments).','Medical insurance.','Annual return flights and paid holidays.','Tuition fee concession for up to 2 children.','End-of-service gratuity.','High-quality professional development and clear career routes, including middle leadership.']},
+ {id:'s34',live:true,title:'Mathematics Teacher — August 2027',employer:'International school (BSO accredited)',country:'United Arab Emirates',city:'Dubai',cat:'Teaching & education',type:'Permanent',salary:'Competitive, tax-free',hours:'Full time · starts August 2027',visa:'Overseas hires welcome · relocation allowance',closes:'29 Dec 2026',exp:'Maths degree + PGCE/QTS; KS3 to A Level',posted:'4 Dec 2026',d:0,
+  summary:'Due to continued growth, a BSO-accredited international school in Dubai is appointing outstanding Mathematics Teachers to its Secondary Mathematics department from August 2027. You will teach Mathematics from Key Stage 3 to IGCSE/GCSE and A Level, and help shape an ambitious, improving department. The role is full time and permanent, with a competitive tax-free salary, furnished accommodation and a relocation allowance for overseas appointments. Middle leaders and early career teachers (NQTs/ECTs) are welcome. Interviews are held in Dubai or by video call for overseas candidates; only shortlisted candidates are contacted and the school may appoint before the closing date.',
+  duties:['Teach Mathematics across Key Stage 3, Key Stage 4 (IGCSE/GCSE) and Key Stage 5 (A Level).','Build deep mathematical understanding, fluency and problem-solving, and show how maths applies to the real world.','Develop mathematical reasoning and communication, and prepare students for external exams.','Adapt teaching for SEND, EAL and the most able, and support numeracy across the school.','Act as a form tutor, work with parents and contribute to extra-curricular activities such as maths clubs, UKMT Challenges or Olympiads.'],
+  reqs:['Degree in Mathematics or a related subject.','Recognised teaching qualification (PGCE/PGDE, B.Ed or equivalent), plus QTS or equivalent.','Able to teach Mathematics at Key Stage 3, IGCSE/GCSE and A Level (A Level experience preferred but not essential).','Track record of good to outstanding teaching and strong exam results.','Excellent communication skills.','Desirable: international or EAL experience, and confidence with classroom technology.','Early career teachers welcome: years taught at this BSO-accredited school count towards QTS.','All appointments are subject to pre-employment checks, including identity, qualifications, full employment history, references and police clearance from every country you have lived or worked in.'],
+  benefits:['Competitive tax-free salary.','Furnished accommodation.','Relocation allowance (overseas appointments).','Medical insurance.','Annual return flights and paid holidays.','Tuition fee concession for up to 2 children.','End-of-service gratuity.','High-quality professional development and clear career routes, including middle leadership.']},
+ {id:'s14',live:true,title:'Bank Staff Nurse',employer:'NHS Foundation Trust · Visa sponsorship available',country:'United Kingdom',city:'Basingstoke, Hampshire',cat:'Healthcare & nursing',type:'Permanent',salary:'£19.97 per hour',visa:'Skilled Worker visa sponsorship considered',closes:'9 Dec 2026',exp:'1+ year as a Registered Nurse',posted:'2 Dec 2026',d:2,
+  summary:'An opportunity for experienced registered staff nurses to join friendly, enthusiastic nursing teams as Bank Staff Nurses with an NHS Foundation Trust in Basingstoke, Hampshire. A range of shifts is offered, including weekdays, weekends, earlies, lates, long days and nights. Bank work gives you experience across a variety of clinical areas and specialties, working alongside healthcare support workers, doctors and other professionals. Pay is £19.97 per hour.',
+  reqs:['Registered staff nurse with at least 1 year of experience.','Evidence of IV training (certificates required).','English: IELTS 5+.','Candidates who need Skilled Worker sponsorship are welcome to apply; eligibility is decided by the employer for each application.','Please do not re-apply if you have applied in the last 6 months.'],
+  benefits:['Flexible shifts: weekdays, weekends, earlies, lates, long days and nights.','Experience across different clinical areas and specialties.','Visa: the employer sponsors the Skilled Worker visa (Certificate of Sponsorship); the candidate makes the visa application.','Costs: who pays for visa, recruitment and travel costs is not stated; a written breakdown should be requested before accepting an offer.','Housing: not stated.']},
+ {id:'s27',live:true,title:'Carpenter',employer:'Siding & soffits contractor · 6 vacancies',country:'Canada',city:'Surrey, BC',cat:'Construction',type:'Permanent',salary:'CAD 38.50 per hour',hours:'35 hours per week',yearly:'Approx. CAD 70,100 per year',visa:'Open to candidates with or without a Canadian work permit',closes:'23 Dec 2026',exp:'1 to 2 years; high school diploma',posted:'2 Dec 2026',d:2,
+  summary:'Permanent, full-time on-site carpenter roles with a siding and soffits contractor in Surrey, British Columbia. There are 6 vacancies, starting as soon as possible. You will read plans, prepare layouts to building code, and cut, assemble and install wood, lightweight steel and other materials, including windows, doors, stairs and mouldings. Hours are 35 per week and pay is CAD 38.50 per hour. The employer accepts applications from candidates with or without a valid Canadian work permit.',
+  duties:['Read blueprints, drawings and sketches to determine work requirements.','Prepare layouts that conform to building codes, using measuring tools.','Measure, cut, shape, assemble and join wood, wood substitutes, lightweight steel and other materials.','Fit and install windows, doors, stairs, mouldings and hardware.'],
+  reqs:['Secondary (high) school graduation certificate.','1 to 2 years of experience.','English language.','Open to Canadian citizens, permanent and temporary residents, and other candidates with or without a valid Canadian work permit.'],
+  benefits:['Permanent, full-time position.','Visa: the employer accepts candidates without a Canadian work permit, but sponsorship is not promised. Who arranges and pays for the work permit is not stated.']},
+ {id:'s28',live:true,title:'Drywall Installer',employer:'Drywall systems contractor · 6 vacancies',country:'Canada',city:'Surrey, BC',cat:'Construction',type:'Permanent',salary:'CAD 38.50 per hour',hours:'35 hours per week',yearly:'Approx. CAD 70,100 per year',visa:'Open to candidates with or without a Canadian work permit',closes:'23 Dec 2026',exp:'1 to 2 years; high school diploma',posted:'2 Dec 2026',d:2,
+  summary:'Permanent, full-time on-site drywall installer roles with a drywall systems contractor in Surrey, British Columbia. There are 6 vacancies, starting as soon as possible. You will measure, cut and install drywall sheets, then tape, fill and finish joints to a smooth surface. Hours are 35 per week and pay is CAD 38.50 per hour. The employer accepts applications from candidates with or without a valid Canadian work permit.',
+  duties:['Measure, cut, fit and install drywall sheets.','Tape over joints using a taping machine and embed tape in compound.','Fill joints, nail indentations, holes and cracks with joint compound using a trowel and broad knife.','Apply successive coats of compound and sand seams and joints.','Smooth out excess compound and allow each coat to dry.'],
+  reqs:['Secondary (high) school graduation certificate.','1 to 2 years of experience.','English language.','Open to Canadian citizens, permanent and temporary residents, and other candidates with or without a valid Canadian work permit.'],
+  benefits:['Permanent, full-time position.','Visa: the employer accepts candidates without a Canadian work permit, but sponsorship is not promised. Who arranges and pays for the work permit is not stated.']},
+ {id:'s26',live:true,title:'Bending Machine Operator',employer:'Rebar fabrication company · 6 vacancies',country:'Canada',city:'Delta, BC',cat:'Manufacturing',type:'Permanent',salary:'CAD 30.00 per hour',hours:'40 hours per week + overtime available',yearly:'Approx. CAD 62,400 per year (before overtime)',visa:'Open to candidates with or without a Canadian work permit',closes:'22 Dec 2026',exp:'7 months to 1 year; no formal education required',posted:'1 Dec 2026',d:3,
+  summary:'Permanent, full-time bending machine operator roles with a rebar fabrication company in Delta, British Columbia. There are 6 vacancies, starting as soon as possible. You will set up and operate metalworking machines to cut, bend and shape metal stock in a metal fabrication workshop. Hours are 40 per week across early morning, day, evening and night shifts, with overtime available. Pay is CAD 30.00 per hour, with health, financial and other benefits. The employer accepts applications from candidates with or without a valid Canadian work permit.',
+  duties:['Lay out, set up and operate one or more light or heavy metalworking machines.','Cut, bend, roll, ream, punch, drill, weld or otherwise shape and form metal stock into parts or products.','Investigate problems and make minor repairs.','Clean and lubricate machinery and equipment.'],
+  reqs:['No degree, certificate or diploma required.','7 months to 1 year of experience.','English language.','Experience with overhead cranes, saws, shears and CNC machines, including bending and cutting machines.','Able to handle loads up to 23 kg (50 lb), stand for long periods and do physically demanding, repetitive work in a dusty, noisy environment.','Good attention to detail, hand-eye coordination and judgement.','Own steel-toed safety boots.'],
+  benefits:['Health: dental, health care, disability and paramedical coverage.','Financial: bonus, life insurance and RRSP (retirement savings plan).','Other: free parking, on-site amenities and travel insurance.','Overtime available.','Visa: the employer accepts candidates without a Canadian work permit, but sponsorship is not promised. Who arranges and pays for the work permit is not stated.']},
+ {id:'s22',live:true,title:'Evening Service Support Worker (Band 2)',employer:'NHS community healthcare trust · 2 posts',country:'United Kingdom',city:'Birmingham',cat:'Healthcare & nursing',type:'Permanent',salary:'£25,272 per year pro rata (approx. £10,100 for 15 hrs/week)',hours:'15 hours per week: 3 evenings, 5.30–10.30pm',visa:'Sponsorship applications considered by employer',closes:'14 Dec 2026 (may close early)',exp:'Not stated',posted:'30 Nov 2026',d:4,
+  summary:'Two part-time Evening Service Support Worker posts with an NHS community healthcare trust in Birmingham, joining its expanding multidisciplinary night service. Each post is 15 hours per week over 3 evenings (5.30–10.30pm). You will support the evening nurses as they respond to referrals and care for patients in their own homes. Pay is £25,272 per year pro rata. The advert may close early once enough applications are received, so apply as soon as possible.',
+  duties:['Support the evening nurses when responding to referrals for patients in their own homes.','Work closely with, and under the direction of, the registered nurses.','Help with lone working and manual handling needs in patients’ homes.','Contribute to an expanding multidisciplinary night service.'],
+  reqs:['Innovative, forward-thinking and flexible.','Able to work 3 evenings a week, 5.30–10.30pm.','Comfortable working in patients’ homes and with manual handling.','Candidates who need Skilled Worker sponsorship may apply; eligibility is decided by the employer and UK immigration rules.'],
+  benefits:['Join an expanding NHS community night service.','Regular evening hours (15 hours per week).','Visa: the employer says sponsorship applications are welcome and considered alongside others. Who pays visa costs is not stated.']},
+ {id:'s24',live:true,title:'Apprentice Mechanic — Trucks & Transport Vehicles',employer:'Truck service centre · 1 vacancy',country:'Canada',city:'Windsor, ON',cat:'Transport & logistics',type:'Permanent',salary:'CAD 36.50 per hour',hours:'40 hours per week',yearly:'Approx. CAD 75,900 per year',visa:'Open to candidates with or without a Canadian work permit',exp:'7 months to 1 year; high school diploma',posted:'30 Nov 2026',d:4,
+  summary:'A permanent, full-time on-site apprentice mechanic role with a truck service centre in Windsor, Ontario, starting as soon as possible. You will repair and maintain commercial transport trucks and truck-trailer systems, and advise customers on the work done. Hours are 40 per week across early morning, morning, day and evening shifts, and pay is CAD 36.50 per hour. The employer accepts applications from candidates in Canada and from other candidates, with or without a valid Canadian work permit.',
+  duties:['Inspect mechanical units to locate faults and malfunctions.','Adjust, repair or replace parts and components of commercial transport truck systems.','Adjust, repair or replace parts and components of truck-trailer systems.','Estimate parts and labour costs for maintenance and repairs.','Discuss work with your supervisor.','Advise customers on work performed and future repair needs.','Provide customer service.'],
+  reqs:['Secondary (high) school graduation certificate.','7 months to 1 year of experience.','English language.','Open to Canadian citizens, permanent and temporary residents, and other candidates with or without a valid Canadian work permit.']},
+ {id:'s16',live:true,title:'Automotive Mechanic',employer:'National auto service & tyre retailer · Multiple workshops',country:'Australia',city:'Cargo, NSW',cat:'Skilled trades',type:'Permanent',salary:'AUD 75,000–85,000 per year + super',visa:'Visa sponsorship available (482)',closes:'22 Dec 2026',exp:'1–2 years post-apprenticeship',posted:'28 Nov 2026',d:6,
+  summary:'Trade-qualified, experienced Light Vehicle Motor Mechanics are needed to join the workshops of a well-established national company, one of Australia’s leading auto mechanical service and tyre retailers. The salary is AUD 75,000 to 85,000 per year plus superannuation, with a generous bonus plan and overtime pay. The employer is an approved TSS/482 visa sponsor and may offer sponsorship to well-qualified candidates who need it; local and onshore candidates who are available immediately are given priority.',
+  duties:['Perform scheduled maintenance services.','Detect and diagnose faults in engines and parts.','Dismantle and remove engine assemblies, transmissions, steering mechanisms and other components.','Test and adjust mechanical parts.','Inspect vehicles for roadworthiness.','Repair and replace worn or defective parts.','Fit tyres.'],
+  reqs:['Trade-qualified Light Vehicle Motor Mechanic.','At least 1 to 2 years of automotive experience after completing an apprenticeship.','Current driver’s licence.','Excellent customer service and people skills, a positive attitude and strong work ethic.','Able to multitask and work well in a team.'],
+  benefits:['Competitive pay with a generous bonus plan and overtime pay.','Product discounts and laundered uniforms.','Modern workshop with the latest equipment and scan tools.','Skills development and career progression.','Visa: approved TSS/482 sponsor; sponsorship may be offered to well-qualified candidates. Who pays visa, recruitment and travel costs is not stated.']},
+ {id:'s19',live:true,title:'Registered Nurse — Aged Care',employer:'Residential aged care facility',country:'Australia',city:'Caloundra, Sunshine Coast, QLD',cat:'Healthcare & nursing',type:'Permanent',salary:'AUD 80,000–105,000 per year + super + penalties',visa:'482 & 186 visa sponsorship (onshore applicants)',closes:'26 Dec 2026',exp:'2+ years recent aged care / clinical experience',posted:'28 Nov 2026',d:6,
+  summary:'A full-time, permanent Registered Nurse role in a residential aged care facility on the Sunshine Coast, Queensland. You will deliver safe, effective, person-centred care to residents, supporting them, their families and the wider clinical team in line with the Aged Care Quality Standards. The salary is AUD 80,000 to 105,000 per year plus superannuation and penalty rates. 482 and 186 visa sponsorship is available for eligible international nurses already in Australia, including sponsorship transfers, with a pathway to permanent residency after 24 months, subject to eligibility.',
+  duties:['Deliver safe, high-quality nursing care to aged care residents.','Conduct comprehensive clinical assessments and develop individualised care plans.','Administer medications and monitor resident outcomes.','Manage wound care, chronic disease management and clinical reviews.','Supervise and support Enrolled Nurses and care staff.','Keep accurate clinical documentation and comply with the Aged Care Quality Standards.','Liaise with GPs, families and allied health professionals to achieve the best resident outcomes.'],
+  reqs:['Current AHPRA registration (Registered Nurse Division 1), or eligible to apply / in the process of registering.','Registered Nurse qualification equivalent to Australian standards.','Minimum 2 years’ recent clinical experience in aged care, acute care or hospital settings.','English proficiency (IELTS, OET or equivalent, as required for the visa).','Able to meet Department of Home Affairs 482 visa requirements.','Strong clinical assessment and care planning skills.','Excellent communication and teamwork skills, and commitment to person-centred aged care.'],
+  benefits:['AUD 80,000–105,000 per year plus super and penalty rates, with consistent full-time hours.','Secure, long-term permanent employment.','482 visa sponsorship (or sponsorship transfer) for eligible onshore applicants.','Pathway to permanent residency (186) after 24 months, subject to eligibility.','Supportive clinical environment with experienced clinical leaders.','Affordable coastal lifestyle on the Sunshine Coast.']},
+ {id:'s17',live:true,title:'Chef — FIFO / DIDO / BIBO',employer:'Global food services company · Energy & Resources sites',country:'Australia',city:'Multiple sites across QLD & NSW',cat:'Hospitality',type:'Permanent',salary:'AUD 97,000–100,000 per year + super',hours:'FIFO 2:1 or BIBO/DIDO 2:2 rosters',visa:'Visa sponsorship (candidates in Australia or overseas)',closes:'4 Dec 2026',exp:'Mass-catering experience; Cert III Commercial Cookery',posted:'27 Nov 2026',d:7,
+  summary:'Full-time, permanent chef roles with one of the world’s leading food services providers, cooking for Energy & Resources sites across Queensland and NSW. Rosters are BIBO/DIDO 2:2 or FIFO 2:1 out of Brisbane, and FIFO 2:1 out of the Cairns, Darwin and Townsville regions. The salary is AUD 97,000 to 100,000 per year plus superannuation. Visa sponsorship is available for suitably experienced chefs, whether they are living in Australia or overseas.',
+  duties:['Prepare and cook high-quality food in high-volume, mass-catering environments.','Help drive the latest food trends and bring innovation to the menu.','Maintain the highest standards of food hygiene, safety and cleanliness.','Work closely with the kitchen team in a fast-paced environment.','Work a variety of rosters and shifts on remote sites.'],
+  reqs:['Australian citizenship or full Australian working rights, OR relevant Energy & Resources chef experience and seeking visa sponsorship (candidates in Australia or overseas).','Trade Certificate or Certificate III in Commercial Cookery.','Previous experience in mass catering (volume cooking).','Strong understanding of food hygiene, safety and cleanliness. A Food Safety Supervisor Certificate is highly regarded for line chefs and required for leadership roles.','Strong cooking, food preparation and knife skills.','Flexible to work a variety of rosters and shifts.','English language.'],
+  benefits:['Competitive salary plus superannuation.','Training, upskilling and development opportunities.','Benefits and recognition programme.','Visa: sponsorship available for eligible candidates in Australia or overseas. Who pays visa costs is not stated.']},
+ {id:'s21',live:true,title:'Veterinarian',employer:'Small animal veterinary hospital',country:'Australia',city:'Encounter Bay, SA',cat:'Healthcare & nursing',type:'Permanent',salary:'Competitive (not stated) + long-term bonus',visa:'Visa sponsorship & relocation assistance',closes:'23 Dec 2026',exp:'BVSc or equivalent; 3+ years clinical (preferred)',posted:'27 Nov 2026',d:7,
+  summary:'A full-time veterinarian role at a thriving small animal clinic in the coastal town of Encounter Bay, South Australia, part of a national veterinary group. The clinic is a fully equipped hospital (including ultrasound) with an experienced team of vets and nurses, including a vet with surgical memberships who offers strong development. You will have flexibility to suit your lifestyle, autonomy to influence clinical standards and patient care, and structured support to develop your leadership skills. Visa sponsorship and relocation assistance are available.',
+  reqs:['Bachelor of Veterinary Science (BVSc) or an equivalent degree recognised in Australia.','Minimum 3 years’ clinical experience (preferred).','Committed to high standards of patient and client care.','A collaborative, approachable team player.','Passionate about professional growth and ongoing learning.'],
+  benefits:['Competitive salary with annual performance reviews.','Visa sponsorship and relocation assistance.','Long-term incentive: 10% of your salary set aside each year for three years, paid as a cash bonus after your third year.','Paid veterinary board registration, radiation licence and VIN membership.','Generous CPD allowance and paid study leave.','Paid parental leave, plus paid leave for your pets.','Novated vehicle leasing, fitness passport and team referral bonuses.','Wellness support through an Employee Assistance Program; Mental Health First Aid accredited, Great Place to Work certified employer.']},
+ {id:'s23',live:true,title:'Catering Assistant',employer:'NHS health board (Wales)',country:'United Kingdom',city:'Llandudno, Wales',cat:'Hospitality',type:'Permanent',salary:'£26,300 per year pro rata',visa:'Sponsorship applications considered by employer',closes:'28 Dec 2026',exp:'2 years',posted:'27 Nov 2026',d:7,
+  summary:'A Catering Assistant role with an NHS health board in Llandudno, North Wales. You will work as part of the catering team to provide the best quality catering service to patients and staff, and share good practice as the service develops to meet changing needs. Pay is £26,300 per year pro rata.',
+  duties:['Work as part of the catering team to deliver high-quality food service to patients and staff.','Share learned best practice with colleagues to help develop catering services.','Adapt to changes in the service as the department responds to changing needs.'],
+  reqs:['2 years of relevant experience.','English language.','Committed to quality and teamwork.','Candidates who need Skilled Worker sponsorship may apply; eligibility is decided by the employer and UK immigration rules.'],
+  benefits:['NHS employment.','Visa: the employer says sponsorship applications are welcome and considered alongside others. Who pays visa costs is not stated.']},
+ {id:'s13',live:true,title:'Registered Nurse — Day Surgery Unit',employer:'NHS Foundation Trust · Visa sponsorship available',country:'United Kingdom',city:'Chelmsford, Essex',cat:'Healthcare & nursing',type:'Permanent',salary:'£32,073 per year base',yearly:'Up to approx. £74,000 total package incl. overtime',visa:'Skilled Worker visa sponsorship considered',closes:'23 Dec 2026',exp:'3+ years as a Registered Nurse',posted:'27 Nov 2026',d:7,
+  summary:'An exciting opportunity for an enthusiastic, motivated Registered Nurse to join the multidisciplinary team in the Day Surgery Unit at Broomfield Hospital, Chelmsford, with an NHS Foundation Trust. Pay is £32,073 per year (pro rata for part time). The employer welcomes applications from candidates who need Skilled Worker visa sponsorship, and these are considered alongside all other applications.',
+  reqs:['3+ years of experience as a qualified Registered Nurse.','Registration with the Nursing and Midwifery Council (NMC) required to practise in the UK.','Candidates who need Skilled Worker sponsorship are welcome to apply; eligibility is decided by the employer for each application.','English language requirements as set by the NMC and the employer.'],
+  benefits:['Base salary £32,073 per year (NHS Agenda for Change Band 5), plus overtime opportunities.','Unsocial-hours enhancements for nights, weekends and bank holidays.','NHS Pension Scheme with employer contributions.','27 days’ annual leave plus bank holidays, rising with length of service.','NHS training, development and career progression.','Visa: the employer sponsors the Skilled Worker visa (Certificate of Sponsorship); the candidate makes the visa application.','Costs: who pays for visa, recruitment and travel costs is not stated; a written breakdown should be requested before accepting an offer.','Housing: not stated.']},
+ {id:'s9',live:true,title:'Apprentice Electrician (Construction)',employer:'Construction contractor · 4 vacancies',country:'Canada',city:'Regina & Moose Jaw, SK',cat:'Construction',type:'Contract',salary:'CAD 18.00–35.00 per hour (negotiable)',hours:'30 hours per week, part time leading to full time',yearly:'Approx. CAD 28,100–54,600 per year',exp:'1 to 2 years experience',posted:'26 Nov 2026',d:8,
+  summary:'On-site apprentice electrician roles with a technical services and general contracting company in Regina and Moose Jaw, Saskatchewan. There are 4 vacancies on a term or contract basis, starting as soon as possible. The roles are part time (30 hours per week, day shifts) leading to full time. Pay is CAD 18.00 to 35.00 per hour, to be negotiated. Work covers commercial and residential construction, installation, service, repair, maintenance and troubleshooting across various sites, so candidates must be willing to relocate.',
+  reqs:['Secondary (high) school graduation certificate, or equivalent experience.','1 to 2 years of experience.','English language.','Own tools, steel-toed safety boots and hard hat.','Client-focused, organised and shows initiative.','Excellent spoken and written communication, strong interpersonal skills and a team player.']},
+ {id:'s10',live:true,title:'Truck & Transport Mechanic Apprentice',employer:'Transport company · 2 vacancies',country:'Canada',city:'Brampton, ON',cat:'Transport & logistics',type:'Permanent',salary:'CAD 37.00 per hour',hours:'37.5–44 hours per week',yearly:'Approx. CAD 72,200–84,700 per year',exp:'1 to 2 years experience; college diploma',posted:'25 Nov 2026',d:9,
+  summary:'Permanent, full-time on-site roles for an apprentice truck and transport vehicle mechanic with a transport company in Brampton, Ontario. There are 2 vacancies, starting as soon as possible. Hours are 37.5 to 44 per week across morning, day and evening shifts. Pay is CAD 37.00 per hour. The role specialises in truck-trailer repair.',
+  duties:['Inspect and test mechanical units to locate faults and malfunctions.','Adjust, repair or replace parts and components of commercial transport truck systems.','Adjust, repair or replace parts and components of truck-trailer systems.','Repair or replace mechanical units or components.','Test and adjust repaired systems to manufacturer’s specifications.','Perform scheduled maintenance service.'],
+  reqs:['College/CEGEP education.','1 to 2 years of experience.','English language.','Criminal record check.','Able to work in a fast-paced environment with close attention to detail.','Accurate, flexible and client-focused, with good judgement and excellent spoken communication.']},
+ {id:'s25',live:true,title:'Construction Worker',employer:'Construction services company · 10 vacancies',country:'Canada',city:'Edmonton, AB',cat:'Construction',type:'Permanent',salary:'CAD 28.50 per hour',hours:'35 hours per week + overtime',yearly:'Approx. CAD 51,900 per year (before overtime)',visa:'Open to candidates with or without a Canadian work permit',closes:'25 Dec 2026',exp:'7 months to 1 year; high school diploma',posted:'25 Nov 2026',d:9,
+  summary:'Permanent, full-time construction worker roles, with some general labouring duties, for a construction services company in Edmonton, Alberta. There are 10 vacancies, starting as soon as possible. Work covers residential, industrial, commercial and institutional projects, roofing, driveways, sidewalks and curbs, across urban, rural, remote and high-rise sites. Hours are 35 per week with overtime required and available, across flexible shifts including early mornings, evenings, weekends and on call. Pay is CAD 28.50 per hour with dental and health benefits. The employer accepts applications from candidates with or without a valid Canadian work permit.',
+  duties:['Load, unload and transport construction materials.','Assist in framing houses, erecting walls and building roofs.','Level earth to fine grade specifications.','Pave and rake asphalt.','Clean and pile salvaged materials.','Perform routine maintenance work.','Clean up chemical spills and other contaminants.','Remove rubble and debris from construction sites.'],
+  reqs:['Secondary (high) school graduation certificate.','7 months to 1 year of experience.','English language.','Criminal record check.','Experience with equipment such as bobcats, air compressors, air and nail guns, drills, chain saws, sandblasters and hand tools.','Able to handle loads up to 23 kg (50 lb) and work outdoors, at heights, underground and in confined, noisy, dusty and hot conditions.','Own steel-toed boots, hard hat, safety glasses, gloves and a mobile phone.','Willing to travel and relocate between sites.','Dependable, flexible, accurate and a good team player.'],
+  benefits:['Dental plan and health care plan.','Overtime available.','Visa: the employer accepts candidates without a Canadian work permit, but sponsorship is not promised. Who arranges and pays for the work permit is not stated.']},
+ {id:'s29',live:true,title:'Electrician',employer:'Electrical contractor · 5 vacancies',country:'Canada',city:'Vancouver, BC',cat:'Skilled trades',type:'Permanent',salary:'CAD 42.25 per hour',hours:'40 hours per week',yearly:'Approx. CAD 87,900 per year',visa:'Open to candidates with or without a Canadian work permit',closes:'8 Dec 2026',exp:'1 to 2 years',posted:'24 Nov 2026',d:10,
+  summary:'Permanent, full-time on-site electrician roles with an electrical contractor in Vancouver, British Columbia, working across various locations. There are 5 vacancies, starting as soon as possible. You will install, test, troubleshoot and maintain electrical systems in residential and commercial buildings, including low-voltage services, underground and overhead cabling and power generation systems. Hours are 40 per week and pay is CAD 42.25 per hour. The employer offers on-the-job training tailored to young workers and accepts applications from candidates with or without a valid Canadian work permit.',
+  duties:['Read and interpret blueprints, maps, drawings and specifications.','Design and construct low-voltage (30–750V) multiphase services for single or multi-meter installations.','Install underground wiring and cables, and surface-mount or overhead cables.','Splice, join and connect wires.','Install power generation, standby power and power conditioning systems.','Test and measure voltage, loads and ground-fault integrity of circuits; troubleshoot and isolate faults.','Renovate electrical systems in residential and commercial buildings.','Run preventive maintenance programmes and keep maintenance reports.','Estimate costs and materials.','Instruct apprentices.'],
+  reqs:['1 to 2 years of experience.','English language.','No formal degree, certificate or diploma listed by the employer (trade certification may be required to work as an electrician in BC).','Open to Canadian citizens, permanent and temporary residents, and other candidates with or without a valid Canadian work permit.'],
+  benefits:['Permanent, full-time position.','On-the-job training tailored to young workers.','Equal opportunity employer.','Visa: the employer accepts candidates without a Canadian work permit, but sponsorship is not promised. Who arranges and pays for the work permit is not stated.']},
+ {id:'s20',live:true,title:'Vehicle Painter (Automotive Spray Painter)',employer:'Automotive refinishing workshop',country:'Australia',city:'Fyshwick, Canberra, ACT',cat:'Skilled trades',type:'Permanent',salary:'AUD 80,000–85,000 per year + super',hours:'38 hours per week',visa:'Visa sponsorship available',closes:'23 Dec 2026',exp:'Cert III + 2 years, or 3+ years experience',posted:'23 Nov 2026',d:11,
+  summary:'A full-time Vehicle Painter role with an automotive refinishing workshop in Fyshwick, Canberra. You will prepare and refinish vehicle surfaces, match automotive paint colours and deliver professional-quality paint finishes across a variety of vehicles and repair projects, including hail, dent and body repairs. The salary is AUD 80,000 to 85,000 per year plus superannuation for 38 hours per week, and visa sponsorship is available.',
+  duties:['Prepare vehicle panels for painting, including sanding, cleaning, masking and priming.','Match and mix automotive paint colours to manufacturer specifications.','Apply primers, base coats and clear coats using professional spray-painting equipment.','Refinish damaged panels and blend adjoining painted surfaces.','Inspect completed paintwork and fix any imperfections.','Polish and finish painted surfaces to a high standard.','Work on hail, dent and body repairs.','Maintain spray equipment, tools and workshop facilities.','Follow health and safety procedures, including safe chemical handling and spray booth operation.','Work with the workshop team to meet production deadlines.'],
+  reqs:['Certificate III in Automotive Refinishing Technology (or equivalent trade qualification) with 2 years’ experience, OR at least 3 years of relevant professional experience in place of formal qualifications.','Demonstrated automotive spray-painting and vehicle refinishing experience.','Strong colour-matching, paint-mixing and finishing skills.','Able to operate automotive spray equipment safely and effectively.','Excellent attention to detail and able to work independently.','Good communication and teamwork skills.'],
+  benefits:['Full-time, stable employment.','Competitive salary plus superannuation.','Modern, well-equipped refinishing workshop.','Supportive, professional team.','Opportunity to develop automotive refinishing skills on a variety of vehicles.','Visa sponsorship available. Who pays visa costs is not stated.']},
+ {id:'s11',live:true,title:'Truck Driver',employer:'Logistics company · 14 vacancies',country:'Canada',city:'Surrey, BC',cat:'Transport & logistics',type:'Permanent',salary:'CAD 37.00 per hour',hours:'40 hours per week',yearly:'Approx. CAD 77,000 per year',exp:'No experience needed (training provided)',posted:'19 Nov 2026',d:15,
+  summary:'Permanent, full-time on-site truck driver roles with a logistics company in Surrey, British Columbia. There are 14 vacancies, starting as soon as possible. Hours are 40 per week and pay is CAD 37.00 per hour. No previous experience is needed, as the employer will train. The employer has identified this as a green job, contributing to positive environmental outcomes and Canada’s net-zero target.',
+  duties:['Operate and drive straight or articulated trucks to transport goods and materials.','Drive as part of a two-person team or convoy.','Load and unload goods.','Perform pre-trip, en route and post-trip inspections and oversee all aspects of the vehicle.','Inspect tires, lights, brakes, cold storage and other equipment.','Perform brake adjustments, preventive maintenance and emergency roadside repairs.','Receive and relay information to central dispatch.','Record cargo information, hours of service, distance travelled and fuel consumption.'],
+  reqs:['Secondary (high) school graduation certificate.','Driver’s licence: Class 1 (or Class A).','English language.','No experience required; training is provided.']},
+ {id:'s18',live:true,title:'Baker (Cakes & Pastries)',employer:'National cake & dessert franchise bakery',country:'Australia',city:'Campbelltown, SA',cat:'Hospitality',type:'Permanent',salary:'AUD 80,000–85,000 per year',visa:'Visa sponsorship available',closes:'13 Dec 2026',exp:'3+ years commercial baking; Cert III in Baking',posted:'13 Nov 2026',d:21,
+  summary:'A stable, full-time permanent Baker role with a store of Australia and New Zealand’s leading specialty cake and dessert franchise in Campbelltown, South Australia. You will prepare and bake a range of products with a strong focus on cakes and pastries, taking part in every stage of preparation and baking, not just finishing or machine operation. The salary is AUD 80,000 to 85,000 per year, depending on experience, and visa sponsorship is available for the right candidate.',
+  duties:['Check equipment cleanliness and premises before production runs to meet health, safety and food safety rules.','Check raw material quality and accurately weigh and measure ingredients.','Knead, mature, cut, mould, mix and shape dough and pastry goods.','Prepare pastry fillings and other fillings for cakes and pastries.','Monitor oven temperatures and product appearance to set correct baking times.','Coordinate forming, loading, baking, unloading, de-panning and cooling of batches.','Glaze buns and pastries, and decorate cakes with cream, icing and other finishes.','Operate machines that roll, mould and cut dough products.','Empty, clean and grease baking trays, tins and equipment.','Maintain consistent product quality, presentation and portion control, following production schedules.'],
+  reqs:['Minimum 3 years full-time commercial experience as a Baker.','Proven experience baking cakes and pastries.','Certificate III in Baking or an equivalent recognised qualification (mandatory).','Able to work across all stages of the baking process.','Strong attention to detail, consistency and understanding of food safety standards.','Able to work independently and as part of a team.','Willing to work early mornings and/or weekends as production requires.'],
+  benefits:['Competitive salary of AUD 80,000–85,000 per year, based on experience.','Stable, full-time permanent position.','Work with a well-established national brand, with career growth across a successful franchise network.','Supportive team in a busy, professional bakery.','Ongoing training and skill development.','Visa sponsorship available for the right candidate. Who pays visa costs is not stated.']},
+];
+const HEADS={
+ about:['About us','Who we are','An international recruitment agency headquartered in the UAE','We connect candidates from around the world with employers abroad, supported by regional teams in India, the UK and Australia.'],
+ services:['Our services','Recruitment services','Recruitment services for international hiring','Services offered by Ardine & Yami. Each links to a dedicated page with scope and next steps.'],
+ jobs:['Find a job','Vacancies','Find international jobs','Search by destination, category and employment type. Filters sync to the URL in the live build so searches can be shared.'],
+ candidates:['For candidates','Candidates','Guidance for candidates','What to expect when applying through us, how to prepare, and which steps are handled by employers or authorities.'],
+ employers:['For employers','Employers','Hire international talent','Tell us about the roles you need to fill. A consultant will review your requirements and discuss next steps.'],
+ submitcv:['Submit CV','Submit your CV','Submit your CV','Register your details so we can consider you for current and future vacancies that match your experience.'],
+ offices:['Global offices','Locations','Our global offices','Head office in the United Arab Emirates, with regional offices in India, the United Kingdom and Australia.'],
+ contact:['Contact us','Contact','Contact us','Send us a message, or choose the route that fits your enquiry.']
+};
+const NAV=[['Home','home'],['About Us','about'],['Our Services','services'],['Find a Job','jobs'],['For Candidates','candidates'],['For Employers','employers'],['Global Offices','offices'],['Contact Us','contact']];
+const LEGAL_URL={'Privacy policy':'privacy-policy','Terms & conditions':'terms-and-conditions','Cookie policy':'cookie-policy'};
+const TOP_URL={home:'index',about:'about',services:'services',jobs:'jobs',candidates:'candidates',employers:'employers',submitcv:'submit-cv',offices:'locations',contact:'contact'};
+function urlFor(page,param){
+  if(page==='service')return param+'.html';
+  if(page==='country')return param+'.html';
+  if(page==='job')return 'job-'+param+'.html';
+  if(page==='apply')return 'apply-'+param+'.html';
+  if(page==='legal')return (LEGAL_URL[param]||'privacy-policy')+'.html';
+  return (TOP_URL[page]||'index')+'.html';
+}
+const ROUTE=window.AY_ROUTE||{};
+const SAVED={"home-hero":"hero.png","home-why":"why.png","emp-photo":"emp-photo.webp","about-team":"about.png","service-international-recruitment":"service-international-recruitment.webp","service-permanent":"service-permanent.webp","service-executive-search":"service-executive-search.webp","service-engineering":"service-engineering.webp","service-hospitality":"service-hospitality.webp","service-healthcare":"service-healthcare.webp"};
+class Component extends DCLogic {
+  state={page:ROUTE.page||'home',param:ROUTE.param||null,fq:'',fCountry:'',fCat:'',fType:'',sentEmp:false,sentCv:false};
+  go(page,param=null){if(window.AY_STATIC){location.href=(window.AY_BASE||'')+urlFor(page,param);return;}this.setState({page,param,sentEmp:false,sentCv:false,menuOpen:false});window.scrollTo(0,0);}
+  componentDidMount(){this.loadImgs();this.onR=()=>this.setState({w:window.innerWidth});this.onR();window.addEventListener('resize',this.onR);}
+  loadImgs(){
+    const P={about:'Teamwork',emp:'Employment','svc-permanent':'Employment','svc-temporary-contract':'Temporary_work','svc-executive-search':'Executive_search','svc-skilled-trades':'Welding','svc-logistics':'Truck_driver','svc-agriculture':'Farmer','svc-manufacturing':'Factory','svc-business-admin-hr':'Office'};
+    const L={...P,'united-kingdom':'Tower_Bridge','australia':'Sydney_Opera_House','canada':'Moraine_Lake','germany':'Brandenburg_Gate','new-zealand':'Milford_Sound','france':'Paris','spain':'Sagrada_Família','united-arab-emirates':'Burj_Khalifa','saudi-arabia':'Kingdom_Centre','qatar':'Doha','kuwait':'Kuwait_City','bahrain':'Manama','oman':'Muscat'};
+    Object.entries(L).forEach(([slug,t])=>fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t)).then(r=>r.json()).then(d=>{
+      let u=d.thumbnail&&d.thumbnail.source;if(!u||!u.includes('/commons/'))return;u=u.replace(/\/(\d+)px-/,'/960px-');
+      this.setState(s=>({imgs:{...(s.imgs||{}),[slug]:u}}));}).catch(()=>{}));
+  }
+  componentWillUnmount(){window.removeEventListener('resize',this.onR);}
+  renderVals(){
+    const s=this.state,p=s.page,g=(pg,pa)=>(e)=>{e&&e.preventDefault&&e.preventDefault();this.go(pg,pa);};
+    const w=s.w||1400,wide=w>=1280,narrow=!wide;
+    const go={};['home','about','services','jobs','candidates','employers','submitcv','offices','contact'].forEach(k=>go[k]=g(k));
+    go.privacy=g('legal','Privacy policy');go.terms=g('legal','Terms & conditions');go.cookies=g('legal','Cookie policy');
+    const job=j=>({...j,benefits:j.benefits||[],hasBenefits:!!(j.benefits&&j.benefits.length),sample:!j.live,isLive:!!j.live,duties:j.duties||[],hasDuties:!!(j.duties&&j.duties.length),reqs:j.reqs||[],hasReqs:!!(j.reqs&&j.reqs.length),noReqs:!(j.reqs&&j.reqs.length),open:g('job',j.id),apply:g('apply',j.id)});
+    const jobs=JOBS.map(job);
+    const ctry=COUNTRIES.find(c=>c.slug===s.param)||COUNTRIES[0];
+    const svc=SERVICES.find(x=>x.slug===s.param)||SERVICES[0];
+    const cj=jobs.find(j=>j.id===s.param)||jobs[0];
+    const q=s.fq.toLowerCase();
+    const filtered=jobs.filter(j=>(!q||j.title.toLowerCase().includes(q))&&(!s.fCountry||j.country===s.fCountry)&&(!s.fCat||j.cat===s.fCat)&&(!s.fType||j.type===s.fType));
+    let head;
+    if(p==='country')head=['Destinations / '+ctry.name,'Destination market',ctry.name,'General information about recruitment for roles in '+ctry.name+'. Visa and immigration requirements are set by the national authorities and must be verified with official sources.'];
+    else if(p==='service')head=['Services / '+svc.name,'Service '+svc.num,svc.name,svc.desc];
+    else if(p==='job')head=['Vacancies / '+cj.title,cj.city+', '+cj.country,cj.title,cj.employer+' · '+cj.type];
+    else if(p==='apply')head=['Apply','Application',('Apply: '+cj.title),'Complete the form below. Fields marked as required are validated on both the browser and the server in the live build.'];
+    else if(p==='legal')head=[s.param,'Legal',s.param,'How Ardine & Yami handles information and the terms that apply to candidates and employers.'];
+    else head=HEADS[p]||['','','',''];
+    const PIC={o:{},n:{}};{const I=s.imgs||{};PIC.n.hero=true;PIC.n.why=true;PIC.o.hero=[];PIC.o.why=[];PIC.n.about=true;PIC.o.about=[];[,['emp','emp'],['svc','svc-'+svc.slug]].forEach(([k,key])=>{PIC.o[k]=I[key]?[{src:I[key],alt:''}]:[];PIC.n[k]=!I[key];});}
+    const SB=window.AY_BASE||'',slotSrc={};
+    [['hero','home-hero'],['why','home-why'],['about','about-team'],['emp','emp-photo'],['svc',svc.imgId]].forEach(([k,id])=>{if(SAVED[id]){slotSrc[k]=SB+SAVED[id];PIC.o[k]=[];PIC.n[k]=true;}});
+    const ev=k=>e=>this.setState({[k]:e.target.value});
+    const AYM='contact@ardineandyami.com',AYW='971521363917';
+    const applyFor=p==='apply'?cj.title+' — '+cj.city+', '+cj.country:'General application (no specific vacancy)';
+    const applyBody='Hello Ardine & Yami,\n\nI would like to apply for: '+applyFor+'\n\nFull name:\nPhone (with country code):\nCountry of residence:\nYears of relevant experience:\nQualifications / licences:\nLanguages spoken:\n\nI have attached my CV.\n\nThank you.';
+    const LINKS={
+      applyWa:'https://wa.me/'+AYW+'?text='+encodeURIComponent('Hello Ardine & Yami, I would like to apply for: '+applyFor+'. I will share my CV here.'),
+      applyMail:'mailto:'+AYM+'?subject='+encodeURIComponent('Application: '+applyFor)+'&body='+encodeURIComponent(applyBody)
+    };
+    return {
+      ...LINKS,
+      is:{home:p==='home',about:p==='about',services:p==='services',service:p==='service',jobs:p==='jobs',job:p==='job',candidates:p==='candidates',employers:p==='employers',offices:p==='offices',contact:p==='contact',country:p==='country',legal:p==='legal'},
+      mailOpen:!!s.mailOpen,openMail:()=>this.setState({mailOpen:true}),closeMail:()=>this.setState({mailOpen:false}),
+      mailWho:s.mailWho||'Candidate',mailSubj:s.mailSubj??'Recruitment enquiry',mailMsg:s.mailMsg??'',
+      setMailWho:e=>this.setState({mailWho:e.target.value}),setMailSubj:e=>this.setState({mailSubj:e.target.value}),setMailMsg:e=>this.setState({mailMsg:e.target.value}),
+      mailLink:'mailto:contact@ardineandyami.com?subject='+encodeURIComponent('['+(s.mailWho||'Candidate')+'] '+(s.mailSubj??'Recruitment enquiry'))+'&body='+encodeURIComponent(s.mailMsg??''),
+      waOpen:!!s.waOpen,openWa:()=>this.setState({waOpen:true}),closeWa:()=>this.setState({waOpen:false}),stop:e=>e.stopPropagation(),
+      waWho:s.waWho||'Candidate',waMsg:s.waMsg??'Hello Ardine & Yami, I would like to know more about your recruitment services.',
+      setWaWho:e=>this.setState({waWho:e.target.value}),setWaMsg:e=>this.setState({waMsg:e.target.value}),
+      waLink:'https://wa.me/971521363917?text='+encodeURIComponent('['+(s.waWho||'Candidate')+'] '+(s.waMsg??'Hello Ardine & Yami, I would like to know more about your recruitment services.')),
+      wide,narrow,showCtas:w>=720,menuOpen:!!s.menuOpen,menuVisible:narrow&&!!s.menuOpen,menuLabel:s.menuOpen?'Close':'Menu',
+      toggleMenu:()=>this.setState(x=>({menuOpen:!x.menuOpen})),
+      notHome:p!=='home',isForm:p==='submitcv'||p==='apply',go,
+      head:{crumb:head[0],kicker:head[1],title:head[2],intro:head[3]},
+      navItems:NAV.map(([label,k])=>({label,go:go[k]})),
+      countries:COUNTRIES.map(c=>{const img=(s.imgs||{})[c.slug];return {...c,img,noImg:!img,open:g('country',c.slug)};}),
+      pic:PIC.o,nopic:PIC.n,slotSrc,
+      ctryImgList:(s.imgs||{})[ctry.slug]?[{src:s.imgs[ctry.slug],alt:ctry.imgHint}]:[],ctryNoImg:!(s.imgs||{})[ctry.slug],ctryCredit:!!(s.imgs||{})[ctry.slug],
+      services:SERVICES.map(x=>({...x,open:g('service',x.slug)})),
+      industries:INDUSTRIES.map((name,i)=>({name,num:String(i+1).padStart(2,'0')})),
+      offices:OFFICES,
+      stepsCand:['Explore suitable vacancies.','Submit an application and CV.','Complete screening and assessment.','Attend interviews with relevant employers.','Receive updates and follow instructions for next employment steps.'].map((t,i)=>({n:'0'+(i+1),t})),
+      stepsEmp:['Submit your staffing requirements.','Discuss the role with our recruitment team.','We source and screen suitable candidates.','We coordinate interviews and selection.','We support the agreed recruitment and onboarding process.'].map((t,i)=>({n:'0'+(i+1),t})),
+      why:[['International sourcing','Candidate pools across multiple regions.'],['Cross-market coordination','Head office and regional teams working together.'],['Personalised support','A named contact through the process.'],['Employer focus','Shortlists built around your brief.'],['Clear communication','Regular, honest updates.'],['Structured screening','Consistent checks before introduction.'],['Labour-market understanding','Awareness of each destination’s expectations.'],['Confidential handling','Candidate data handled securely.']].map(([t,d])=>({t,d})),
+      latestJobs:jobs.slice(0,3),
+      testimonials:[
+        {q:'The team explained every step clearly, from screening to my employer interview. I always knew what was happening next and what documents I needed.',by:'Registered Nurse · placed in the United Kingdom'},
+        {q:'They took the time to understand our requirements and sent a focused shortlist of candidates who were genuinely ready for the role.',by:'Operations Manager · logistics company, Germany'},
+        {q:'Communication was quick and honest throughout. They helped me prepare for interviews and kept me updated until my start date was confirmed.',by:'Sous Chef · placed in New Zealand'}],
+      svc,svcSteps:['Briefing: we confirm the role, location and requirements.','Sourcing through our international network.','Screening, assessment and shortlisting.','Interview coordination and offer support.'].map((t,i)=>({n:'0'+(i+1),t})),
+      fq:s.fq,fCountry:s.fCountry,fCat:s.fCat,fType:s.fType,setQ:ev('fq'),setCountry:ev('fCountry'),setCat:ev('fCat'),setType:ev('fType'),
+      clearF:()=>this.setState({fq:'',fCountry:'',fCat:'',fType:''}),
+      filteredJobs:filtered,jobCount:filtered.length,noJobs:filtered.length===0,
+      job:cj,jobFacts:[['Destination',cj.country],['Location',cj.city],['Category',cj.cat],['Employment type',cj.type],['Salary',cj.salary],['Hours',cj.hours],['Yearly pay',cj.yearly],['Visa',cj.visa],['Apply by',cj.closes],['Experience',cj.exp],['Posted',cj.posted]].filter(([k,v])=>v).map(([k,v])=>({k,v})),
+      ctry,ctryFacts:[{k:'Typical job categories',v:ctry.cats.join(' · ')},{k:'Language expectations',v:ctry.lang},{k:'Recruitment process',v:'Application and screening with us, employer interview and selection, then offer and contract. Work-permit steps, where applicable, are handled through the official routes.'}],
+      ctryJobs:jobs.filter(j=>j.country===ctry.name),noCtryJobs:!jobs.some(j=>j.country===ctry.name),
+      candTopics:[['Before you apply','Check the experience, qualifications and language level each vacancy lists.'],['Your CV','Keep it clear: dates, employers, duties and certificates.'],['Interviews','Most first interviews are by video. We share preparation notes in advance.'],['Documents','You may be asked for certificates, references and identity documents for verification.']].map(([t,d])=>({t,d})),
+      overseas:[['Application & selection','Apply, be screened, and be selected by the employer.','We support'],['Interviews & checks','Interviews and qualification checks.','We coordinate'],['Offer & contract','The employer issues the offer and contract.','Employer'],['Work permit / visa','Where applicable, decided by government authorities.','Authorities'],['Document verification','Attestation or recognition of qualifications.','Independent / official'],['Relocation','Preparation for travel and arrival, where offered.','Confirm per role']].map(([t,d,who])=>({t,d,who})),
+      empFields:[['Company name',''],['Contact person',''],['Business email','name@company.com'],['Telephone','+44 …'],['Company country',''],['Position to fill',''],['Number required','e.g. 5'],['Destination country',''],['Job category',''],['Employment type','Permanent / contract'],['Salary range (if known)',''],['Desired start date','MM / YYYY']].map(([l,p])=>({l,p})),
+      cvFields:[['Full legal name',''],['Email address',''],['Telephone (with country code)','+91 …'],['Country of residence',''],['Preferred destination',''],['Preferred job category',''],['Years of relevant experience',''],['Highest relevant qualification',''],['Languages spoken',''],['Licences / certifications','Optional']].map(([l,p])=>({l,p})),
+      applyingFor:p==='apply'?cj.title+' — '+cj.city+', '+cj.country:'General application (no specific vacancy)',
+      sentEmp:s.sentEmp,sentCv:s.sentCv,sendEmp:()=>this.setState({sentEmp:true}),sendCv:()=>this.setState({sentCv:true}),
+      legalSections:['Who we are','What information we collect','How we use it','Retention & your rights']
+    };
+  }
+}
+</script>
+</body>
+</html>

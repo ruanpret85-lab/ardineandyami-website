@@ -1,0 +1,17 @@
+{
+  "name": "ardine-and-yami-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ardine & Yami — International Recruitment. Static website (HTML, CSS, JS).",
+  "scripts": {
+    "start": "serve . -l 3000",
+    "dev": "serve . -l 3000",
+    "build": "echo \"Static site — no build step. Deploy this folder as-is.\""
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
